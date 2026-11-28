@@ -1,0 +1,78 @@
+# Sources & provenance (as of 28 Nov 2026)
+
+## Business data
+- Branch names, addresses, hours, phone 013 347 6777 and Maps links: owner's Google Business Profile manager (confirmed by Ahmed, 28 Nov 2026).
+- Grillo Butcher hours: confirmed by Ahmed — daily 07:00–22:30.
+- Grillo Events location (plus code 3HH3+PG2) and hours 07:00–23:30: from owner; not yet verified on Google.
+- Events offers (cooking only 350 SAR on 3 platters; full package 2,300 SAR = sheep from Grillo Butcher + 3 platters + 10 plates jareesh): from the designer's offer artwork/captions (`grillo-ads/events/`).
+- Mansaf (Naimi lamb) 69 SAR, Fanateer: designer's offer artwork/caption (`grillo-ads/mansaf/`) and order.grillogo.com.
+- Lat/lng Fanateer & Firdous: exa.ai place data (approx.). Ratings: Google via exa.ai / arabplaces.com.
+- Menu items & prices (SAR): curated subset of https://order.grillogo.com/ read 28 Nov 2026; item thumbnails are that site's own item photos (downloaded, resized to 480px WebP) — `assets/photos/menu/`.
+- Ordering: https://order.grillogo.com/m (menu https://order.grillogo.com/). Keeta link and table booking (https://widget.servmeco.com/?oid=1276, Fanateer): from the Google listings. Talabat (Al-Firdous): talabat.com listing.
+- Instagram @grillo_aljubail (Google listing); TikTok @grillorestgo (owner).
+- CR 2055104363: shown in the grillogo.com footer (legal name مطعم ركن مشوي الجديد لتقديم الوجبات) — confirm.
+- Placeholders: WhatsApp number, email, VAT number, final domain, HungerStation/Jahez/Mrsool/ToYou links.
+
+## Brand assets (designer, `/workspace/grillo-ads/`)
+- Logo (`brand/logo.png`, `logo_w1200.png`) → `assets/img/logo-*.webp`, emblem crop → `emblem-96.webp`, `favicon-64.png`, `icon-192.png`.
+- Colors gold #A58D43, green #4C7356 (events: lighter green from the events sign). Fonts Cairo + Noto Kufi Arabic (`brand/fonts/`, subset to WOFF2).
+- `web/hero_1920x800`, `hero_1080x1350`, `card_restaurants`, `card_events` → `assets/hero/` (text-free banners). `card_butchery` is AI-generated → kept only as `assets/hero/card-butchery-designer.webp` (unused); the butcher card uses a real owner photo.
+- `mansaf_photo.jpg`, `events/thabayeh_photo.jpg`, `events/*_post_1080x1350.png`, `grillo_events_sign.jpg` → `assets/photos/offers`, `assets/photos/events`, gallery copies. (`brand/photo_boxes.jpg` is a debug image with drawn rectangles and `photo_full_sm.jpg` duplicates the mansaf photo — not used.)
+
+## Gallery photos — Google Maps listing photos (curated, resized to ≤1000px WebP)
+Collected by the Maps Manager into `/workspace/grillo-photos/<branch>/` (source URLs in each `urls.tsv`). Only owner/food/vibe photos with no overlaid text were picked; `menu_` images and customer-looking photos avoided.
+
+| Site file | Origin |
+|---|---|
+| `assets/photos/gallery/fanateer/fan-owner-024.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_014.jpg`) |
+| `assets/photos/gallery/fanateer/fan-owner-041.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_031.jpg`) |
+| `assets/photos/gallery/fanateer/fan-owner-026.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_016.jpg`) |
+| `assets/photos/gallery/fanateer/fan-owner-017.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_007.jpg`) |
+| `assets/photos/gallery/fanateer/fan-owner-018.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_008.jpg`) |
+| `assets/photos/gallery/fanateer/fan-vibe-097.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/vibe_187.jpg`) |
+| `assets/photos/gallery/fanateer/fan-vibe-098.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/vibe_188.jpg`) |
+| `assets/photos/gallery/fanateer/fan-vibe-093.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/vibe_183.jpg`) |
+| `assets/photos/gallery/firdous/fir-owner-009.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_001.jpg`) |
+| `assets/photos/gallery/firdous/fir-vibe-090.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/vibe_151.jpg`) |
+| `assets/photos/gallery/firdous/fir-owner-016.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_008.jpg`) |
+| `assets/photos/gallery/firdous/fir-vibe-089.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/vibe_150.jpg`) |
+| `assets/photos/gallery/firdous/fir-vibe-093.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/vibe_154.jpg`) |
+| `assets/photos/gallery/firdous/fir-vibe-092.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/vibe_153.jpg`) |
+| `assets/photos/gallery/firdous/fir-owner-025.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_017.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-024.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_021.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-042.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_039.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-004.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_001.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-007.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_004.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-009.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_006.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-028.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_025.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-040.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_037.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-021.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_018.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-008.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_005.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-012.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_009.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-049.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_046.jpg`) |
+| `assets/photos/gallery/butcher/but-owner-029.webp` | Google Maps listing photo, Grillo butcher (`grillo-photos/butcher/owner_026.jpg`) |
+| `assets/photos/gallery/food/fan-food-001.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/food_170.jpg`) |
+| `assets/photos/gallery/food/fan-food-003.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/food_172.jpg`) |
+| `assets/photos/gallery/food/fan-food-004.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/food_173.jpg`) |
+| `assets/photos/gallery/food/fan-food-005.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/food_174.jpg`) |
+| `assets/photos/gallery/food/fan-food-009.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/food_178.jpg`) |
+| `assets/photos/gallery/food/fan-owner-016.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_006.jpg`) |
+| `assets/photos/gallery/food/fan-owner-020.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_010.jpg`) |
+| `assets/photos/gallery/food/fan-owner-028.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_018.jpg`) |
+| `assets/photos/gallery/food/fan-owner-029.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_019.jpg`) |
+| `assets/photos/gallery/food/fan-owner-037.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_027.jpg`) |
+| `assets/photos/gallery/food/fir-owner-018.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_010.jpg`) |
+| `assets/photos/gallery/food/fir-owner-036.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_028.jpg`) |
+| `assets/photos/gallery/food/fir-owner-069.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_061.jpg`) |
+| `assets/photos/gallery/food/fir-owner-010.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_002.jpg`) |
+| `assets/photos/gallery/food/fir-owner-050.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_042.jpg`) |
+| `assets/photos/gallery/events/fan-owner-072.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_062.jpg`) |
+| `assets/photos/gallery/events/fan-owner-074.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_064.jpg`) |
+| `assets/photos/gallery/events/fan-owner-061.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_051.jpg`) |
+| `assets/photos/gallery/events/fan-owner-066.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_056.jpg`) |
+| `assets/photos/gallery/events/fan-owner-057.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_047.jpg`) |
+| `assets/photos/gallery/events/fan-owner-081.webp` | Google Maps listing photo, Grillo fanateer (`grillo-photos/fanateer/owner_071.jpg`) |
+| `assets/photos/gallery/events/fir-owner-041.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_033.jpg`) |
+| `assets/photos/gallery/events/fir-owner-029.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_021.jpg`) |
+| `assets/photos/gallery/events/fir-owner-014.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_006.jpg`) |
+Credit: © Grillo (photos from the business's Google Maps listings). Confirm usage rights with the owner before launch.
