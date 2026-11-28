@@ -13,7 +13,7 @@ Pages: `index.html` (group home with 3 category cards) · `restaurants.html` (Al
 | Gallery photos | drop files into `assets/photos/gallery/{fanateer,firdous,butcher,events,food,offers}/`, then `python3 scripts/build-gallery.py` (converts to WebP, writes `js/gallery.js`; optional `captions.json` per folder) |
 | Domain / hreflang / canonical | `python3 scripts/build-pages.py https://your-domain.com` (regenerates the 4 HTML shells) + set `brand.domain` in `data.js` |
 
-**Still to fill in `js/data.js`:** `brand.whatsapp` (digits, intl format e.g. `9665XXXXXXXX`), `brand.vat`, `brand.email`, `brand.domain`, delivery URLs for HungerStation / Jahez / Mrsool / ToYou. Until WhatsApp is set, WhatsApp buttons are greyed placeholders and the events form opens WhatsApp's contact picker with the prefilled (Arabic) message.
+**Still to fill in `js/data.js`:** `brand.whatsapp` (digits, intl format e.g. `9665XXXXXXXX`), `brand.vat`, `brand.email`, `brand.domain`. Until WhatsApp is set, WhatsApp buttons are greyed placeholders and the events form opens WhatsApp's contact picker with the prefilled (Arabic) message.
 
 ## Languages
 Arabic (default, RTL) · English · اردو Urdu (RTL) · हिन्दी Hindi · বাংলা Bengali · മലയാളം Malayalam · Filipino · 한국어 Korean · 日本語 Japanese · 简体中文 Chinese.
