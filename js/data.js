@@ -119,7 +119,7 @@ window.GRILLO = {
   }
  ],
  "delivery": [   // url "" = placeholder ("To be added"). Fill in when links are known.
-  {"id":"keeta","name":{"ar":"كيتا","en":"Keeta"},"url":"https://m.mykeeta.com/marketing/applaunch/index.html?openType=appLaunch&locale=ar&region=SA&bizline=3&qrcode_id=1sv9josd&url_id=1965256391979454495","branches":["fanateer","firdous"]},
+  {"id":"keeta","name":{"ar":"كيتا","en":"Keeta"},"url":"https://url.mykeeta.com/RtcuJoxz","branches":["fanateer","firdous"]},
  ],
  "menu": {
   "source": "https://order.grillogo.com/ (Grillo online ordering) – read 28 Nov 2026",
