@@ -21,7 +21,7 @@ window.GRILLO = {
   "menuUrl": "https://order.grillogo.com/",
   "website": "https://www.grillogo.com/",
   "cr": "2055104363",
-  "vat": "",
+  "vat": "300484599700003",
   "domain": ""
  },
  "branches": [
