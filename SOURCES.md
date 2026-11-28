@@ -11,7 +11,7 @@
 - Ordering: https://order.grillogo.com/m (menu https://order.grillogo.com/). Keeta link and table booking (https://widget.servmeco.com/?oid=1276, Fanateer): from the Google listings. Talabat (Al-Firdous): talabat.com listing.
 - Instagram @grillo_aljubail (Google listing); TikTok @grillorestgo (owner).
 - CR 2055104363: shown in the grillogo.com footer (legal name مطعم ركن مشوي الجديد لتقديم الوجبات) — confirm.
-- Placeholders: WhatsApp number, email, VAT number, final domain, HungerStation/Jahez/Mrsool/ToYou links.
+- Placeholders: WhatsApp number, email, VAT number, final domain.
 
 ## Brand assets (designer, `/workspace/grillo-ads/`)
 - Logo (`brand/logo.png`, `logo_w1200.png`) → `assets/img/logo-*.webp`, emblem crop → `emblem-96.webp`, `favicon-64.png`, `icon-192.png`.

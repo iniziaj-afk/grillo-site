@@ -119,12 +119,7 @@ window.GRILLO = {
   }
  ],
  "delivery": [   // url "" = placeholder ("To be added"). Fill in when links are known.
-  {"id":"talabat","name":{"ar":"طلبات","en":"Talabat"},"url":"https://www.talabat.com/ksa/restaurant/16220/grillo--al-fardous","branches":["firdous"]},
   {"id":"keeta","name":{"ar":"كيتا","en":"Keeta"},"url":"https://m.mykeeta.com/marketing/applaunch/index.html?openType=appLaunch&locale=ar&region=SA&bizline=3&qrcode_id=1sv9josd&url_id=1965256391979454495","branches":["fanateer","firdous"]},
-  {"id":"hungerstation","name":{"ar":"هنقرستيشن","en":"HungerStation"},"url":""},
-  {"id":"jahez","name":{"ar":"جاهز","en":"Jahez"},"url":""},
-  {"id":"mrsool","name":{"ar":"مرسول","en":"Mrsool"},"url":""},
-  {"id":"toyou","name":{"ar":"تو يو","en":"ToYou"},"url":""}
  ],
  "menu": {
   "source": "https://order.grillogo.com/ (Grillo online ordering) – read 28 Nov 2026",
