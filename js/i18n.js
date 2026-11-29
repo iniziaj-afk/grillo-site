@@ -19,8 +19,12 @@ window.I18N = {
   ],
   t: {
 ar: {
-  book_table:"احجز طاولة", brand:"جريللو", nav_home:"الرئيسية", nav_rest:"المطاعم", nav_events:"المناسبات", nav_butcher:"الملحمة", nav_contact:"تواصل",
+  book_table:"احجز طاولة", brand:"جريللو", nav_home:"الرئيسية", nav_rest:"المطاعم", nav_events:"المناسبات", nav_butcher:"الملحمة", nav_contact:"تواصل", nav_menu:"المنيو",
   order_online:"اطلب أونلاين", view:"عرض التفاصيل", all_branches:"كل الفروع",
+  view_menu:"عرض المنيو", menu_lead:"منيو مطعمي جريللو الفناتير والفردوس في الجبيل الصناعية، بالأسعار من موقع الطلب الرسمي.",
+  menu_diff:"الأسعار واحدة في الفرعين. بعض الأصناف متوفرة في فرع واحد فقط.", menu_only:"في هذا الفرع فقط",
+  menu_search:"ابحث في المنيو", menu_search_ph:"اسم الطبق أو الصنف", menu_no_results:"لا توجد نتائج مطابقة.",
+  menu_vat:"الأسعار بالريال السعودي وشاملة ضريبة القيمة المضافة.", menu_full:"المنيو الكامل", menu_both:"كلا الفرعين", menu_items:"صنف",
   h_kicker:"منذ 1995 · الجبيل الصناعية", h_h1:"مجموعة جريللو",
   h_lead:"مطاعم ومشويات، جريللو للمناسبات، وملحمة جريللو — كل ما تحتاجه في مكان واحد.",
   cat_rest:"المطاعم", cat_rest_d:"فرعا الفناتير والفردوس: مشويات، شاورما، فطور وأطباق عربية.",
@@ -50,8 +54,12 @@ ar: {
   foot_tag:"مشويات عربية وأطباق محلية متنوعة، منذ 1995.", contact_h:"تواصل معنا", legal_h:"البيانات النظامية", cr:"السجل التجاري", vat:"الرقم الضريبي", vat_foot:"الأسعار شاملة ضريبة القيمة المضافة.", draft:"نسخة معاينة أولية", lang_label:"اللغة"
 },
 en: {
-  book_table:"Book a table", brand:"Grillo", nav_home:"Home", nav_rest:"Restaurants", nav_events:"Events", nav_butcher:"Butcher", nav_contact:"Contact",
+  book_table:"Book a table", brand:"Grillo", nav_home:"Home", nav_rest:"Restaurants", nav_events:"Events", nav_butcher:"Butcher", nav_contact:"Contact", nav_menu:"Menu",
   order_online:"Order online", view:"View details", all_branches:"All branches",
+  view_menu:"View menu", menu_lead:"The menu of Grillo's Al-Fanateer and Al-Firdous restaurants in Jubail Industrial City, with prices from the official ordering site.",
+  menu_diff:"Prices are the same at both branches. A few items are available at one branch only.", menu_only:"This branch only",
+  menu_search:"Search the menu", menu_search_ph:"Dish or item name", menu_no_results:"No matching items.",
+  menu_vat:"Prices are in Saudi Riyal and include VAT.", menu_full:"Full menu", menu_both:"Both branches", menu_items:"items",
   h_kicker:"Since 1995 · Jubail Industrial City", h_h1:"Grillo Group",
   h_lead:"Restaurants & grills, Grillo Events, and Grillo Butcher — everything you need in one place.",
   cat_rest:"Restaurants", cat_rest_d:"Al-Fanateer and Al-Firdous: grills, shawarma, breakfast and Arabic dishes.",
@@ -81,8 +89,12 @@ en: {
   foot_tag:"Arabic grills and diverse local dishes, since 1995.", contact_h:"Contact us", legal_h:"Legal details", cr:"Commercial Reg.", vat:"VAT No.", vat_foot:"Prices include VAT.", draft:"Draft preview", lang_label:"Language"
 },
 ko: {
-  book_table:"테이블 예약", brand:"그릴로", nav_home:"홈", nav_rest:"레스토랑", nav_events:"행사·케이터링", nav_butcher:"정육점", nav_contact:"문의",
+  book_table:"테이블 예약", brand:"그릴로", nav_home:"홈", nav_rest:"레스토랑", nav_events:"행사·케이터링", nav_butcher:"정육점", nav_contact:"문의", nav_menu:"메뉴",
   order_online:"온라인 주문", view:"자세히 보기", all_branches:"전체 지점",
+  view_menu:"메뉴 보기", menu_lead:"주바일 산업도시의 그릴로 알파나티르·알피르다우스 레스토랑 메뉴. 가격은 공식 주문 사이트 기준입니다.",
+  menu_diff:"두 지점의 가격은 같습니다. 일부 메뉴는 한 지점에서만 판매됩니다.", menu_only:"이 지점에서만",
+  menu_search:"메뉴 검색", menu_search_ph:"요리 또는 메뉴 이름", menu_no_results:"일치하는 메뉴가 없습니다.",
+  menu_vat:"가격은 사우디 리얄이며 부가세가 포함되어 있습니다.", menu_full:"전체 메뉴", menu_both:"전 지점", menu_items:"개",
   h_kicker:"1995년부터 · 주바일 산업도시", h_h1:"그릴로 그룹",
   h_lead:"레스토랑·그릴, 그릴로 이벤트, 그릴로 정육점 — 필요한 모든 것을 한곳에서.",
   cat_rest:"레스토랑", cat_rest_d:"알파나티르·알피르다우스 지점: 그릴 요리, 샤와르마, 아침 식사, 아랍 요리.",
@@ -112,8 +124,12 @@ ko: {
   foot_tag:"1995년부터 이어온 아랍식 그릴과 다양한 현지 요리.", contact_h:"문의하기", legal_h:"사업자 정보", cr:"상업등록번호", vat:"부가세 번호", vat_foot:"가격에는 부가세가 포함되어 있습니다.", draft:"초안 미리보기", lang_label:"언어"
 },
 ja: {
-  book_table:"テーブルを予約", brand:"グリロ", nav_home:"ホーム", nav_rest:"レストラン", nav_events:"イベント", nav_butcher:"精肉店", nav_contact:"お問い合わせ",
+  book_table:"テーブルを予約", brand:"グリロ", nav_home:"ホーム", nav_rest:"レストラン", nav_events:"イベント", nav_butcher:"精肉店", nav_contact:"お問い合わせ", nav_menu:"メニュー",
   order_online:"オンライン注文", view:"詳しく見る", all_branches:"全店舗",
+  view_menu:"メニューを見る", menu_lead:"ジュベイル工業都市のグリロ・ファナティール店とフィルダウス店のメニュー。価格は公式オーダーサイトに基づきます。",
+  menu_diff:"両店の価格は同じです。一部のメニューは一方の店舗のみです。", menu_only:"この店舗のみ",
+  menu_search:"メニューを検索", menu_search_ph:"料理名・メニュー名", menu_no_results:"該当するメニューがありません。",
+  menu_vat:"価格はサウジリヤル、付加価値税込みです。", menu_full:"全メニュー", menu_both:"両店舗", menu_items:"品",
   h_kicker:"1995年創業 · ジュベイル工業都市", h_h1:"グリロ・グループ",
   h_lead:"レストラン＆グリル、グリロ・イベント、グリロ精肉店 — 必要なものがすべて一か所に。",
   cat_rest:"レストラン", cat_rest_d:"ファナティール店とフィルダウス店：グリル、シャワルマ、朝食、アラブ料理。",
@@ -143,8 +159,12 @@ ja: {
   foot_tag:"1995年から続くアラブ式グリルと多彩な郷土料理。", contact_h:"お問い合わせ", legal_h:"法的情報", cr:"商業登記番号", vat:"VAT番号", vat_foot:"価格は付加価値税込みです。", draft:"ドラフト版プレビュー", lang_label:"言語"
 },
 zh: {
-  book_table:"预订餐位", brand:"格里洛", nav_home:"首页", nav_rest:"餐厅", nav_events:"宴会活动", nav_butcher:"肉铺", nav_contact:"联系我们",
+  book_table:"预订餐位", brand:"格里洛", nav_home:"首页", nav_rest:"餐厅", nav_events:"宴会活动", nav_butcher:"肉铺", nav_contact:"联系我们", nav_menu:"菜单",
   order_online:"在线点餐", view:"查看详情", all_branches:"全部分店",
+  view_menu:"查看菜单", menu_lead:"朱拜勒工业城格里洛（Al-Fanateer 与 Al-Firdous）餐厅菜单，价格来自官方点餐网站。",
+  menu_diff:"两家分店价格相同。部分菜品仅在其中一家供应。", menu_only:"仅本店供应",
+  menu_search:"搜索菜单", menu_search_ph:"菜名", menu_no_results:"没有匹配的菜品。",
+  menu_vat:"价格以沙特里亚尔计价，含增值税。", menu_full:"完整菜单", menu_both:"两家分店", menu_items:"项",
   h_kicker:"始于1995年 · 朱拜勒工业城", h_h1:"格里洛集团",
   h_lead:"餐厅与烧烤、格里洛宴会、格里洛肉铺——一站满足您的需求。",
   cat_rest:"餐厅", cat_rest_d:"法纳提尔店与菲尔道斯店：烧烤、沙威玛、早餐和阿拉伯美食。",
@@ -174,8 +194,12 @@ zh: {
   foot_tag:"自1995年起，经营阿拉伯烧烤与多样地方美食。", contact_h:"联系我们", legal_h:"法定信息", cr:"商业登记号", vat:"增值税号", vat_foot:"价格含增值税。", draft:"草稿预览", lang_label:"语言"
 },
 ur: {
-  book_table:"ٹیبل بُک کریں", brand:"گریلو", nav_home:"ہوم", nav_rest:"ریسٹورنٹس", nav_events:"تقریبات", nav_butcher:"قصائی", nav_contact:"رابطہ",
+  book_table:"ٹیبل بُک کریں", brand:"گریلو", nav_home:"ہوم", nav_rest:"ریسٹورنٹس", nav_events:"تقریبات", nav_butcher:"قصائی", nav_contact:"رابطہ", nav_menu:"مینو",
   order_online:"آن لائن آرڈر کریں", view:"تفصیل دیکھیں", all_branches:"تمام برانچیں",
+  view_menu:"مینو دیکھیں", menu_lead:"جوبیل صنعتی شہر میں گرلو کے الفناتیر اور الفردوس ریسٹورنٹس کا مینو، قیمتیں سرکاری آرڈر سائٹ سے۔",
+  menu_diff:"دونوں برانچز کی قیمتیں ایک جیسی ہیں۔ کچھ آئٹمز صرف ایک برانچ پر دستیاب ہیں۔", menu_only:"صرف اسی برانچ میں",
+  menu_search:"مینو میں تلاش", menu_search_ph:"ڈش یا آئٹم کا نام", menu_no_results:"کوئی مماثل آئٹم نہیں۔",
+  menu_vat:"قیمتیں سعودی ریال میں ہیں اور VAT شامل ہے۔", menu_full:"مکمل مینو", menu_both:"دونوں برانچز", menu_items:"آئٹمز",
   h_kicker:"1995 سے · جبیل انڈسٹریل سٹی", h_h1:"گریلو گروپ",
   h_lead:"ریسٹورنٹس اور گرِل، گریلو ایونٹس، اور گریلو قصائی — آپ کی ہر ضرورت ایک ہی جگہ۔",
   cat_rest:"ریسٹورنٹس", cat_rest_d:"الفناتیر اور الفردوس برانچیں: گرِل، شوارما، ناشتہ اور عربی کھانے۔",
@@ -205,8 +229,12 @@ ur: {
   foot_tag:"1995 سے عربی گرِل اور متنوع مقامی کھانے۔", contact_h:"ہم سے رابطہ کریں", legal_h:"قانونی معلومات", cr:"کمرشل رجسٹریشن", vat:"ویٹ نمبر", vat_foot:"قیمتیں ویٹ سمیت ہیں۔", draft:"ابتدائی پیش نظارہ", lang_label:"زبان"
 },
 hi: {
-  book_table:"टेबल बुक करें", brand:"ग्रिलो", nav_home:"होम", nav_rest:"रेस्टोरेंट", nav_events:"आयोजन", nav_butcher:"मीट शॉप", nav_contact:"संपर्क",
+  book_table:"टेबल बुक करें", brand:"ग्रिलो", nav_home:"होम", nav_rest:"रेस्टोरेंट", nav_events:"आयोजन", nav_butcher:"मीट शॉप", nav_contact:"संपर्क", nav_menu:"मेन्यू",
   order_online:"ऑनलाइन ऑर्डर करें", view:"विवरण देखें", all_branches:"सभी शाखाएँ",
+  view_menu:"मेन्यू देखें", menu_lead:"जुबैल औद्योगिक शहर में ग्रिलो के अल-फ़नातीर और अल-फ़िरदौस रेस्टोरेंट का मेन्यू, कीमतें आधिकारिक ऑर्डर साइट से।",
+  menu_diff:"दोनों शाखाओं की कीमतें एक जैसी हैं। कुछ आइटम केवल एक शाखा पर उपलब्ध हैं।", menu_only:"केवल इसी शाखा में",
+  menu_search:"मेन्यू खोजें", menu_search_ph:"व्यंजन या आइटम का नाम", menu_no_results:"कोई मेल खाता आइटम नहीं।",
+  menu_vat:"कीमतें सऊदी रियाल में हैं और वैट शामिल है।", menu_full:"पूरा मेन्यू", menu_both:"दोनों शाखाएँ", menu_items:"आइटम",
   h_kicker:"1995 से · जुबैल इंडस्ट्रियल सिटी", h_h1:"ग्रिलो ग्रुप",
   h_lead:"रेस्टोरेंट व ग्रिल, ग्रिलो इवेंट्स और ग्रिलो मीट शॉप — आपकी हर ज़रूरत एक ही जगह।",
   cat_rest:"रेस्टोरेंट", cat_rest_d:"अल-फ़नातीर और अल-फ़िरदौस शाखाएँ: ग्रिल, शावरमा, नाश्ता और अरबी व्यंजन।",
@@ -236,8 +264,12 @@ hi: {
   foot_tag:"1995 से अरबी ग्रिल और विविध स्थानीय व्यंजन।", contact_h:"संपर्क करें", legal_h:"कानूनी जानकारी", cr:"वाणिज्यिक पंजीकरण", vat:"वैट नंबर", vat_foot:"कीमतों में वैट शामिल है।", draft:"ड्राफ़्ट प्रीव्यू", lang_label:"भाषा"
 },
 fil: {
-  book_table:"Mag-book ng mesa", brand:"Grillo", nav_home:"Home", nav_rest:"Mga Restaurant", nav_events:"Events", nav_butcher:"Butcher", nav_contact:"Makipag-ugnayan",
+  book_table:"Mag-book ng mesa", brand:"Grillo", nav_home:"Home", nav_rest:"Mga Restaurant", nav_events:"Events", nav_butcher:"Butcher", nav_contact:"Makipag-ugnayan", nav_menu:"Menu",
   order_online:"Umorder online", view:"Tingnan ang detalye", all_branches:"Lahat ng branch",
+  view_menu:"Tingnan ang menu", menu_lead:"Menu ng mga restaurant ng Grillo sa Al-Fanateer at Al-Firdous sa Jubail Industrial City, na may presyo mula sa opisyal na ordering site.",
+  menu_diff:"Pareho ang presyo sa dalawang branch. Iilang item ang available sa isang branch lang.", menu_only:"Sa branch na ito lang",
+  menu_search:"Maghanap sa menu", menu_search_ph:"Pangalan ng putahe o item", menu_no_results:"Walang tumugmang item.",
+  menu_vat:"Ang mga presyo ay sa Saudi Riyal at kasama na ang VAT.", menu_full:"Buong menu", menu_both:"Parehong branch", menu_items:"item",
   h_kicker:"Mula pa noong 1995 · Jubail Industrial City", h_h1:"Grillo Group",
   h_lead:"Mga restaurant at ihaw, Grillo Events, at Grillo Butcher — lahat ng kailangan mo sa iisang lugar.",
   cat_rest:"Mga Restaurant", cat_rest_d:"Mga branch sa Al-Fanateer at Al-Firdous: ihaw, shawarma, almusal at mga lutong Arabo.",
@@ -267,8 +299,12 @@ fil: {
   foot_tag:"Mga lutong Arabo at iba't ibang lokal na putahe, mula pa noong 1995.", contact_h:"Makipag-ugnayan", legal_h:"Legal na detalye", cr:"Commercial Reg.", vat:"VAT No.", vat_foot:"Kasama na ang VAT sa mga presyo.", draft:"Draft na preview", lang_label:"Wika"
 },
 bn: {
-  book_table:"টেবিল বুক করুন", brand:"গ্রিলো", nav_home:"হোম", nav_rest:"রেস্টুরেন্ট", nav_events:"ইভেন্ট", nav_butcher:"মাংসের দোকান", nav_contact:"যোগাযোগ",
+  book_table:"টেবিল বুক করুন", brand:"গ্রিলো", nav_home:"হোম", nav_rest:"রেস্টুরেন্ট", nav_events:"ইভেন্ট", nav_butcher:"মাংসের দোকান", nav_contact:"যোগাযোগ", nav_menu:"মেনু",
   order_online:"অনলাইনে অর্ডার করুন", view:"বিস্তারিত দেখুন", all_branches:"সব শাখা",
+  view_menu:"মেনু দেখুন", menu_lead:"জুবাইল শিল্পনগরীতে গ্রিলোর আল-ফানাতির ও আল-ফিরদাউস রেস্তোরাঁর মেনু, দাম অফিসিয়াল অর্ডার সাইট থেকে।",
+  menu_diff:"দুই শাখায় দাম একই। কিছু আইটেম শুধু একটি শাখায় পাওয়া যায়।", menu_only:"শুধু এই শাখায়",
+  menu_search:"মেনু খুঁজুন", menu_search_ph:"খাবার বা আইটেমের নাম", menu_no_results:"কোনো মিল পাওয়া যায়নি।",
+  menu_vat:"দাম সৌদি রিয়ালে এবং ভ্যাটসহ।", menu_full:"সম্পূর্ণ মেনু", menu_both:"উভয় শাখা", menu_items:"টি",
   h_kicker:"১৯৯৫ সাল থেকে · জুবাইল ইন্ডাস্ট্রিয়াল সিটি", h_h1:"গ্রিলো গ্রুপ",
   h_lead:"রেস্টুরেন্ট ও গ্রিল, গ্রিলো ইভেন্টস এবং গ্রিলো মাংসের দোকান — আপনার সব প্রয়োজন এক জায়গায়।",
   cat_rest:"রেস্টুরেন্ট", cat_rest_d:"আল-ফানাতির ও আল-ফিরদাউস শাখা: গ্রিল, শাওয়ারমা, নাশতা ও আরবি খাবার।",
@@ -298,8 +334,12 @@ bn: {
   foot_tag:"১৯৯৫ সাল থেকে আরবি গ্রিল ও নানা স্থানীয় খাবার।", contact_h:"যোগাযোগ করুন", legal_h:"আইনি তথ্য", cr:"বাণিজ্যিক নিবন্ধন", vat:"ভ্যাট নম্বর", vat_foot:"দামে ভ্যাট অন্তর্ভুক্ত।", draft:"খসড়া প্রিভিউ", lang_label:"ভাষা"
 },
 ml: {
-  book_table:"ടേബിൾ ബുക്ക് ചെയ്യുക", brand:"ഗ്രില്ലോ", nav_home:"ഹോം", nav_rest:"റെസ്റ്റോറന്റുകൾ", nav_events:"ഇവന്റുകൾ", nav_butcher:"ഇറച്ചിക്കട", nav_contact:"ബന്ധപ്പെടുക",
+  book_table:"ടേബിൾ ബുക്ക് ചെയ്യുക", brand:"ഗ്രില്ലോ", nav_home:"ഹോം", nav_rest:"റെസ്റ്റോറന്റുകൾ", nav_events:"ഇവന്റുകൾ", nav_butcher:"ഇറച്ചിക്കട", nav_contact:"ബന്ധപ്പെടുക", nav_menu:"മെനു",
   order_online:"ഓൺലൈനായി ഓർഡർ ചെയ്യൂ", view:"വിശദാംശങ്ങൾ കാണുക", all_branches:"എല്ലാ ശാഖകളും",
+  view_menu:"മെനു കാണുക", menu_lead:"ജുബൈൽ വ്യവസായ നഗരത്തിലെ ഗ്രില്ലോയുടെ അൽ-ഫനാതീർ, അൽ-ഫിർദൗസ് റെസ്റ്റോറന്റ് മെനു. വിലകൾ ഔദ്യോഗിക ഓർഡർ സൈറ്റിൽ നിന്ന്.",
+  menu_diff:"രണ്ട് ശാഖകളിലും വില ഒന്നുതന്നെ. ചില ഇനങ്ങൾ ഒരു ശാഖയിൽ മാത്രം ലഭ്യം.", menu_only:"ഈ ശാഖയിൽ മാത്രം",
+  menu_search:"മെനുവിൽ തിരയുക", menu_search_ph:"വിഭവത്തിന്റെ പേര്", menu_no_results:"ചേരുന്ന ഇനങ്ങളില്ല.",
+  menu_vat:"വിലകൾ സൗദി റിയാലിൽ, വാറ്റ് ഉൾപ്പെടെ.", menu_full:"പൂർണ്ണ മെനു", menu_both:"രണ്ട് ശാഖകളും", menu_items:"ഇനങ്ങൾ",
   h_kicker:"1995 മുതൽ · ജുബൈൽ ഇൻഡസ്ട്രിയൽ സിറ്റി", h_h1:"ഗ്രില്ലോ ഗ്രൂപ്പ്",
   h_lead:"റെസ്റ്റോറന്റ് & ഗ്രിൽ, ഗ്രില്ലോ ഇവന്റ്സ്, ഗ്രില്ലോ ഇറച്ചിക്കട — നിങ്ങൾക്കാവശ്യമായതെല്ലാം ഒരിടത്ത്.",
   cat_rest:"റെസ്റ്റോറന്റുകൾ", cat_rest_d:"അൽ-ഫനാതീർ, അൽ-ഫിർദൗസ് ശാഖകൾ: ഗ്രിൽ, ഷവർമ, പ്രഭാതഭക്ഷണം, അറബിക് വിഭവങ്ങൾ.",

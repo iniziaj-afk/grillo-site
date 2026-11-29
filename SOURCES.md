@@ -7,8 +7,10 @@
 - Events offers (cooking only 350 SAR on 3 platters; full package 2,300 SAR = sheep from Grillo Butcher + 3 platters + 10 plates jareesh): from the designer's offer artwork/captions (`grillo-ads/events/`).
 - Mansaf (Naimi lamb) 69 SAR, Fanateer: designer's offer artwork/caption (`grillo-ads/mansaf/`) and order.grillogo.com.
 - Lat/lng Fanateer & Firdous: exa.ai place data (approx.). Ratings: Google via exa.ai / arabplaces.com.
-- Menu items & prices (SAR): curated subset of https://order.grillogo.com/ read 28 Nov 2026; item thumbnails are that site's own item photos (downloaded, resized to 480px WebP) — `assets/photos/menu/`.
-- Ordering: https://order.grillogo.com/m (menu https://order.grillogo.com/). Keeta link and table booking (https://widget.servmeco.com/?oid=1276, Fanateer): from the Google listings. Talabat (Al-Firdous): talabat.com listing.
+- Menu highlights on `restaurants.html` (SAR): curated subset of https://order.grillogo.com/ read 28 Nov 2026; item thumbnails — `assets/photos/menu/`.
+- Full restaurant menu on `menu.html` (SAR, tax-inclusive): https://order.grillogo.com/ via `PUT /delivery_areas/{720|721}/` (Fanateer pickup id=720 / outlet 21154, Firdous pickup id=721 / outlet 20418) then `GET /pages/home` (Accept: application/json), re-checked 29 Nov 2026. Item photos from that site's Cloudinary URLs, resized to ≤400px WebP in `assets/menu/`. Regenerator: `scripts/build-menu-data.py`. Shared items have identical prices at both branches; assortment differs (Fanateer 447 priced items, Firdous 414).
+- Ordering: https://order.grillogo.com/m (menu https://order.grillogo.com/). Keeta link and table booking (https://widget.servmeco.com/?oid=1276, Fanateer): from the Google listings.
+- Talabat (Al-Firdous, https://www.talabat.com/ar/ksa/restaurant/16220/grillo--al-fardous and the English `/ksa/` URL): not used for prices. On 29 Nov 2026 both restaurant URLs returned HTTP 307 to the Talabat country homepage (`/ar/ksa`, `/ksa`); JSON/API probes returned 404 or the same homepage. No item prices could be cross-checked.
 - Instagram @grillo_aljubail (Google listing); TikTok @grillorestgo (owner).
 - CR 2055104363: shown in the grillogo.com footer (legal name مطعم ركن مشوي الجديد لتقديم الوجبات) — confirm.
 - Placeholders: WhatsApp number, email, VAT number, final domain.
