@@ -46,7 +46,7 @@
       <nav class="nav" id="nav"></nav></header>`);
     document.body.insertAdjacentHTML("beforeend", `<footer id="contact"><div class="foot-in">
       <div><img class="flogo" src="assets/img/logo-300.webp" alt="Grillo" width="110" height="88"><p id="footTag"></p></div>
-      <div><h4 id="fContactH"></h4><p><a id="fPhone"></a></p><p><a href="${B.instagram}" target="_blank" rel="noopener">Instagram</a> · <a href="${B.tiktok}" target="_blank" rel="noopener">TikTok</a></p><p><a href="${B.website}" target="_blank" rel="noopener">${B.website.replace(/^https?:\/\//, "")}</a></p></div>
+      <div><h4 id="fContactH"></h4><p><a id="fPhone"></a></p>${B.email ? `<p><a class="ltr" href="mailto:${esc(B.email)}">${esc(B.email)}</a></p>` : ""}<p><a href="${B.instagram}" target="_blank" rel="noopener">Instagram</a> · <a href="${B.tiktok}" target="_blank" rel="noopener">TikTok</a></p><p><a href="${B.website}" target="_blank" rel="noopener">${B.website.replace(/^https?:\/\//, "")}</a></p></div>
       <div><h4 id="fLegalH"></h4><p><span id="fCRl"></span>: <span id="fCR"></span></p><p><span id="fVATl"></span>: <span id="fVAT"></span></p><p class="small" id="fVatFoot"></p></div></div>
       <p class="copy">© <span id="yr"></span> <span id="fBrand"></span> — <span id="fDraft"></span></p></footer>
       <div class="float"><a id="fabWa" class="fab wa" href="#" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a><a id="fabCall" class="fab call" href="${tel(B.phoneMain)}" aria-label="Call">📞</a></div>`);
