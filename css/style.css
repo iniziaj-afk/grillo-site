@@ -156,3 +156,17 @@ footer .flogo{width:110px;background:#fff;border-radius:14px;padding:6px}footer 
   .hero-img .lead{margin-inline:0}.hero-img .cta{justify-content:flex-start}
   .hero-img .hero-logo{margin:0 0 10px;width:170px}
 }
+
+/* full menu page — tokens only, same header/tabs/cards/buttons */
+.menu-bar{position:sticky;top:var(--menu-sticky-top,96px);z-index:25;background:var(--c-bg);border-bottom:1px solid var(--c-line);padding:8px 0 0;margin:0 0 8px}
+.menu-search{display:block;margin:4px 0 0}
+.menu-search input{max-width:100%}
+.menu-sizes{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:4px}
+.menu-sizes span{font-size:.85rem;color:var(--c-muted);display:inline-flex;align-items:baseline;gap:6px}
+.menu-sizes .price{font-size:1rem}
+.item .nm .badge{margin-top:4px}
+.cat-block{margin-top:22px;scroll-margin-top:calc(var(--menu-sticky-top,96px) + 56px)}
+.cat-block h3{margin:0 0 10px;color:var(--c-green-d);font-size:1.25rem}
+.cat-block .menu-list{margin-top:0}
+.branch-switch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
+@media(min-width:800px){#menuTabsFull.tabs{flex-wrap:wrap;overflow:visible;padding-bottom:8px}}

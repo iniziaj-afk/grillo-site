@@ -23,6 +23,7 @@
   const ph = t => `<span class="ph-inline">${t}</span>`;
   const loadedFonts = {};
   const IMG_LOGO = "assets/img/logo-600.webp";
+  const assetUrl = p => B.domain ? B.domain + "/" + p : p;
 
   /* ---------- language handling ---------- */
   function applyLang() {
@@ -39,7 +40,7 @@
   function setLang(c) { lang = c; applyLang(); render(); }
 
   /* ---------- shared shell ---------- */
-  const NAV = [["index.html", "nav_home", "home"], ["restaurants.html", "nav_rest", "restaurants"], ["events.html", "nav_events", "events"], ["butcher.html", "nav_butcher", "butcher"]];
+  const NAV = [["index.html", "nav_home", "home"], ["restaurants.html", "nav_rest", "restaurants"], ["menu.html", "nav_menu", "menu"], ["events.html", "nav_events", "events"], ["butcher.html", "nav_butcher", "butcher"]];
   function shell() {
     document.body.insertAdjacentHTML("afterbegin", `<header class="top"><div class="top-row"><a class="brand" href="index.html"><img src="assets/img/emblem-96.webp" width="40" height="40" alt=""><span id="brandName"></span></a>
       <select id="langSel" class="langsel" aria-label="Language">${langs.map(l => `<option value="${l.code}">${l.name}</option>`).join("")}</select></div>
@@ -62,7 +63,14 @@
     $("#fVatFoot").textContent = tt("vat_foot"); $("#yr").textContent = new Date().getFullYear(); $("#fBrand").textContent = tt("brand"); $("#fDraft").textContent = tt("draft");
     const fw = $("#fabWa"); fw.classList.toggle("dim", !B.whatsapp);
     if (B.whatsapp) { fw.href = waLink(""); fw.onclick = null; } else { fw.href = "#"; fw.onclick = e => { e.preventDefault(); const f = $("#evForm"); if (f) f.scrollIntoView(); else location.href = "events.html#book"; }; }
-    document.title = tt(PAGE === "home" ? "h_h1" : { restaurants: "cat_rest", events: "cat_ev", butcher: "cat_bu" }[PAGE]) + " | " + tt("brand") + " — " + (isAr() ? "الجبيل الصناعية" : "Jubail Industrial City");
+    const titleKey = PAGE === "home" ? "h_h1" : { restaurants: "cat_rest", events: "cat_ev", butcher: "cat_bu", menu: "menu_h" }[PAGE];
+    let titleBit = tt(titleKey);
+    if (PAGE === "menu") {
+      const bid = (window._menuBranch && window._menuBranch !== "both") ? window._menuBranch : "";
+      const br = bid && D.branches.find(x => x.id === bid);
+      if (br) titleBit = titleBit + " — " + nm(br.name);
+    }
+    document.title = titleBit + " | " + tt("brand") + " — " + (isAr() ? "الجبيل الصناعية" : "Jubail Industrial City");
     document.querySelectorAll("[data-t]").forEach(e => e.textContent = tt(e.dataset.t));
   }
 
@@ -76,7 +84,7 @@
       ${b.rating ? `<div class="small note ltr">★ ${b.rating.value} (${pn(b.rating.count)})</div>` : ""}
       <div class="row"><a class="btn btn-g" href="${tel(b.phone)}">${tt("call")}</a>
       <a class="btn btn-line" ${B.whatsapp ? `href="${wa}" target="_blank" rel="noopener"` : `aria-disabled="true" href="#" title="${tt("tbd")}"`}>${tt("wa")}${B.whatsapp ? "" : ` · ${tt("tbd")}`}</a>
-      <a class="btn btn-line" href="${b.maps}" target="_blank" rel="noopener">${tt("map")}</a>${b.bookUrl ? `<a class="btn btn-gold" href="${b.bookUrl}" target="_blank" rel="noopener">${tt("book_table")}</a>` : ""}</div></article>`;
+      <a class="btn btn-line" href="${b.maps}" target="_blank" rel="noopener">${tt("map")}</a>${b.group === "restaurants" ? `<a class="btn btn-g" href="menu.html?branch=${b.id}">${tt("view_menu")}</a>` : ""}${b.bookUrl ? `<a class="btn btn-gold" href="${b.bookUrl}" target="_blank" rel="noopener">${tt("book_table")}</a>` : ""}</div></article>`;
   }
   const branchesOf = g => D.branches.filter(b => b.group === g);
   function offerCard(o) {
@@ -129,10 +137,10 @@
   function pageRestaurants() {
     const m = menuHTML();
     $("#app").innerHTML = `
-    <section class="hero sub"><div class="hero-in"><h1>${tt("cat_rest")}</h1><p class="lead">${tt("cat_rest_d")}</p><div class="cta"><a class="btn btn-gold" href="${B.orderOnline}" target="_blank" rel="noopener">${tt("order_online")}</a><a class="btn btn-o" href="#menu">${tt("menu_h")}</a></div></div></section>
+    <section class="hero sub"><div class="hero-in"><h1>${tt("cat_rest")}</h1><p class="lead">${tt("cat_rest_d")}</p><div class="cta"><a class="btn btn-gold" href="menu.html">${tt("menu_full")}</a><a class="btn btn-o" href="${B.orderOnline}" target="_blank" rel="noopener">${tt("order_online")}</a></div></div></section>
     ${sec("branches", "", `<h2>${tt("branches_h")}</h2><div class="cards">${branchesOf("restaurants").map(branchCard).join("")}</div>`)}
     ${sec("offers", "alt", `<h2>${tt("offers_h")}</h2><div class="offers">${D.offers.filter(o => o.group === "restaurants").map(offerCard).join("")}</div>`)}
-    ${sec("menu", "", `<h2>${tt("menu_h")}</h2><p class="note">${tt("vat_note")}</p><p class="note small">${tt("menu_src")} <a href="${B.menuUrl}" target="_blank" rel="noopener">${tt("full_menu")}</a></p><div id="menuTabs" class="tabs" role="tablist">${m.tabs}</div><div id="menuList" class="menu-list">${m.items}</div>`)}
+    ${sec("menu", "", `<h2>${tt("menu_h")}</h2><p class="note">${tt("vat_note")}</p><p class="note small">${tt("menu_src")} <a href="menu.html">${tt("menu_full")}</a> · <a href="${B.menuUrl}" target="_blank" rel="noopener">${tt("full_menu")}</a></p><div id="menuTabs" class="tabs" role="tablist">${m.tabs}</div><div id="menuList" class="menu-list">${m.items}</div>`)}
     ${sec("delivery", "alt", `<h2>${tt("dl_h")}</h2><div class="dl"><a href="${B.orderOnline}" target="_blank" rel="noopener">${tt("order_online")}<small>order.grillogo.com</small></a>${deliveryBtns()}</div>`)}
     ${sec("gallery", "", `<h2>${tt("gal_h")}</h2>${galleryHTML(["fanateer", "firdous", "food"])}<p class="note small">${tt("gal_note")}</p>`)}`;
   }
@@ -175,19 +183,194 @@
     ${sec("gallery", "alt", `<h2>${tt("gal_h")}</h2>${galleryHTML(["butcher"])}<p class="note small">${tt("gal_note")}</p>`)}`;
   }
 
+
+  /* ---------- full menu page ---------- */
+  const MENU = window.GRILLO_MENU;
+  const menuBranchFromUrl = () => {
+    const b = new URLSearchParams(location.search).get("branch");
+    return (b === "fanateer" || b === "firdous" || b === "both") ? b : "both";
+  };
+  let menuBranch = menuBranchFromUrl();
+  let menuQuery = "";
+  window._menuBranch = menuBranch;
+
+  function setMenuBranch(id) {
+    menuBranch = id;
+    window._menuBranch = id;
+    const u = new URL(location.href);
+    if (id && id !== "both") u.searchParams.set("branch", id); else u.searchParams.delete("branch");
+    history.replaceState({}, "", u);
+    render();
+  }
+  function syncMenuSticky() {
+    const h = document.querySelector("header.top");
+    if (h) document.documentElement.style.setProperty("--menu-sticky-top", h.offsetHeight + "px");
+  }
+  function shortBranch(b) {
+    const shorts = { fanateer: { ar: "الفناتير", en: "Al-Fanateer" }, firdous: { ar: "الفردوس", en: "Al-Firdous" } };
+    const s = shorts[b.id];
+    return s ? (isAr() ? s.ar : s.en) : nm(b.name);
+  }
+  function keetaUrl(branchId) {
+    const d = (D.delivery || []).find(x => x.id === "keeta" && x.url && (!x.branches || x.branches.includes(branchId)));
+    return d ? d.url : "";
+  }
+  function branchActionRow(b) {
+    const keeta = keetaUrl(b.id);
+    const wa = waLink(`السلام عليكم، أرغب بالاستفسار — ${b.name.ar}`);
+    return `<div class="row">
+      <a class="btn btn-gold" href="${B.orderOnline}" target="_blank" rel="noopener">${tt("order_online")}</a>
+      ${keeta ? `<a class="btn btn-g" href="${keeta}" target="_blank" rel="noopener">${esc(nm(D.delivery.find(x => x.id === "keeta").name))}</a>` : ""}
+      <a class="btn btn-line" href="${tel(b.phone)}">${tt("call")}</a>
+      <a class="btn btn-line" ${B.whatsapp ? `href="${wa}" target="_blank" rel="noopener"` : `aria-disabled="true" href="#"`}>${tt("wa")}</a>
+      <a class="btn btn-line" href="${b.maps}" target="_blank" rel="noopener">${tt("map")}</a>
+      ${b.bookUrl ? `<a class="btn btn-line" href="${b.bookUrl}" target="_blank" rel="noopener">${tt("book_table")}</a>` : ""}
+    </div>`;
+  }
+  function itemBranches(it, parentB) {
+    return it.b || parentB || ["fanateer", "firdous"];
+  }
+  function itemMatches(it, branch, q) {
+    const parentB = itemBranches(it);
+    const sizes = (it.s || []).filter(s => branch === "both" || itemBranches(s, parentB).includes(branch));
+    if (it.s) {
+      if (!sizes.length) return false;
+    } else if (branch !== "both" && !parentB.includes(branch)) {
+      return false;
+    }
+    if (q) {
+      const hay = [it.ar, it.en, it.da, it.de].concat(sizes.flatMap(s => [s.ar, s.en])).join(" ").toLowerCase();
+      if (!hay.includes(q)) return false;
+    }
+    return true;
+  }
+  function visibleSizes(it, branch) {
+    const parentB = itemBranches(it);
+    return (it.s || []).filter(s => branch === "both" || itemBranches(s, parentB).includes(branch));
+  }
+  function onlyBadge(it, branch) {
+    const b = itemBranches(it);
+    if (b.length === 1 && (branch === "both" || branch === b[0])) {
+      const br = D.branches.find(x => x.id === b[0]);
+      return `<span class="badge">${tt("menu_only")}${branch === "both" && br ? " · " + esc(shortBranch(br)) : ""}</span>`;
+    }
+    return "";
+  }
+  function menuItemHTML(it, branch) {
+    const sizes = visibleSizes(it, branch);
+    const desc = isAr() ? (it.da || "") : (it.de || it.da || "");
+    const nameMain = esc(isAr() ? it.ar : it.en);
+    const nameSec = esc(isAr() ? it.en : it.ar);
+    const img = it.img ? `<img src="${it.img}" alt="" loading="lazy" width="64" height="64">` : "";
+    let right = "";
+    let extra = "";
+    if (sizes.length) {
+      extra = `<div class="menu-sizes">${sizes.map(s => `<span>${esc(isAr() ? s.ar : s.en)} ${price(s.p)}</span>`).join("")}</div>`;
+    } else {
+      right = price(it.p);
+    }
+    return `<div class="item">${img}<div class="nm"><b>${nameMain}</b><span>${nameSec}</span>${desc ? `<span>${esc(desc)}</span>` : ""}${extra}${onlyBadge(it, branch)}</div>${right}</div>`;
+  }
+  function renderMenuList() {
+    if (!MENU) return;
+    const branch = menuBranch;
+    const q = menuQuery.trim().toLowerCase();
+    const cats = [];
+    let count = 0;
+    MENU.categories.forEach(c => {
+      const items = c.items.filter(it => itemMatches(it, branch, q));
+      if (!items.length) return;
+      items.forEach(it => { count += it.s ? visibleSizes(it, branch).length : 1; });
+      const cname = esc(isAr() ? c.ar : c.en);
+      const c2 = esc(isAr() ? c.en : c.ar);
+      cats.push(`<div class="cat-block" id="mc-${c.id}"><h3>${cname} <span class="small note">${c2} · ${items.length}</span></h3><div class="menu-list">${items.map(it => menuItemHTML(it, branch)).join("")}</div></div>`);
+    });
+    const box = $("#menuFull");
+    if (!box) return;
+    box.innerHTML = cats.length ? cats.join("") : `<p class="note">${tt("menu_no_results")}</p>`;
+    const n = $("#menuCount");
+    if (n) n.textContent = count + " " + tt("menu_items");
+    const tabs = $("#menuTabsFull");
+    if (tabs) {
+      const shown = MENU.categories.filter(c => c.items.some(it => itemMatches(it, branch, q)));
+      tabs.innerHTML = shown.map(c => `<a class="tab" href="#mc-${c.id}">${esc(isAr() ? c.ar : c.en)}</a>`).join("");
+    }
+  }
+  function menuJsonLd() {
+    const branch = menuBranch;
+    const sections = [];
+    (MENU && MENU.categories || []).forEach(c => {
+      const items = c.items.filter(it => itemMatches(it, branch, ""));
+      if (!items.length) return;
+      sections.push({
+        "@type": "MenuSection",
+        name: c.en,
+        alternateName: c.ar,
+        hasMenuItem: items.map(it => {
+          const sizes = visibleSizes(it, branch);
+          const offers = sizes.length
+            ? sizes.map(s => ({ "@type": "Offer", name: s.en, price: s.p, priceCurrency: "SAR" }))
+            : [{ "@type": "Offer", price: it.p, priceCurrency: "SAR" }];
+          const o = { "@type": "MenuItem", name: it.en, alternateName: it.ar, offers: offers.length === 1 ? offers[0] : offers };
+          if (it.de || it.da) o.description = it.de || it.da;
+          if (it.img) o.image = assetUrl(it.img);
+          return o;
+        })
+      });
+    });
+    const rest = D.branches.filter(b => b.group === "restaurants" && (branch === "both" || b.id === branch)).map(b => ({
+      "@type": "Restaurant", name: b.name.en, alternateName: b.name.ar, telephone: b.phone, hasMenu: { "@id": assetUrl("menu.html" + (branch === "both" ? "" : "?branch=" + b.id)) + "#menu" }
+    }));
+    return { "@context": "https://schema.org", "@type": "Menu", "@id": assetUrl("menu.html" + (branch === "both" ? "" : "?branch=" + branch)) + "#menu", name: "Grillo menu", alternateName: "منيو جريللو", inLanguage: ["ar", "en"], hasMenuSection: sections, isMenuOf: rest };
+  }
+  function pageMenu() {
+    const rests = branchesOf("restaurants");
+    const selected = menuBranch === "both" ? rests : rests.filter(b => b.id === menuBranch);
+    const pills = [`<button type="button" class="tab" data-branch="both" aria-selected="${menuBranch === "both"}">${tt("menu_both")}</button>`]
+      .concat(rests.map(b => `<button type="button" class="tab" data-branch="${b.id}" aria-selected="${menuBranch === b.id}">${esc(shortBranch(b))}</button>`)).join("");
+    const actions = selected.map(b => `<article class="card" id="b-${b.id}"><h3>${esc(nm(b.name))}</h3>${!isAr() ? `<div class="small note">${esc(b.name.ar)}</div>` : ""}<div>📍 ${esc(nm(b.address))}</div><div>🕒 ${hoursTxt(b.hoursSpec)}</div>${branchActionRow(b)}</article>`).join("");
+    $("#app").innerHTML = `
+    <section class="hero sub"><div class="hero-in"><img class="hero-logo" src="${IMG_LOGO}" width="160" height="120" alt="Grillo" style="width:min(160px,45vw)">
+      <h1>${tt("menu_h")}</h1><p class="lead">${tt("menu_lead")}</p>
+      <div class="cta"><a class="btn btn-gold" href="${B.orderOnline}" target="_blank" rel="noopener">${tt("order_online")}</a><a class="btn btn-o" href="${tel(B.phoneMain)}">${tt("call")}</a></div></div></section>
+    ${sec("branches", "", `<h2>${tt("branches_h")}</h2><p class="note">${tt("menu_diff")}</p>
+      <div class="branch-switch" id="branchPills">${pills}</div>
+      <div class="cards">${actions}</div>`)}
+    ${sec("menu", "alt", `<h2>${tt("menu_h")}</h2><p class="note">${tt("menu_vat")}</p>
+      <p class="note small"><a href="${B.menuUrl}" target="_blank" rel="noopener">order.grillogo.com</a> · <span id="menuCount"></span></p>
+      <div class="menu-bar" id="menuBar">
+        <label class="menu-search">${tt("menu_search")}<input id="menuQ" type="search" placeholder="${esc(tt("menu_search_ph"))}" value="${esc(menuQuery)}" autocomplete="off"></label>
+        <div id="menuTabsFull" class="tabs" role="navigation"></div>
+      </div>
+      <div id="menuFull"></div>`)}`;
+    renderMenuList();
+    syncMenuSticky();
+    const q = $("#menuQ");
+    if (q) {
+      q.addEventListener("input", () => { menuQuery = q.value; renderMenuList(); });
+      if (menuQuery) { const len = q.value.length; q.focus(); q.setSelectionRange(len, len); }
+    }
+    const pillsEl = $("#branchPills");
+    if (pillsEl) pillsEl.addEventListener("click", e => {
+      const btn = e.target.closest("[data-branch]");
+      if (btn) setMenuBranch(btn.dataset.branch);
+    });
+    if (!syncMenuSticky.bound) { syncMenuSticky.bound = 1; window.addEventListener("resize", syncMenuSticky); }
+  }
+
   /* ---------- structured data ---------- */
   function jsonld() {
     document.querySelectorAll("script[data-ld]").forEach(s => s.remove());
     const days = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"];
     const spec = h => ({ "@type": "OpeningHoursSpecification", dayOfWeek: days, opens: h.open, closes: h.close });
-    const url = p => B.domain ? B.domain + "/" + p : p;
+    const url = assetUrl;
     const out = [];
-    const want = PAGE === "home" ? ["restaurants", "butcher", "events"] : [PAGE];
+    const want = PAGE === "home" ? ["restaurants", "butcher", "events"] : PAGE === "menu" ? ["restaurants"] : [PAGE];
     D.branches.filter(b => want.includes(b.group)).forEach(b => {
       const o = { "@context": "https://schema.org", "@type": b.type === "butcher" ? "ButcherShop" : "Restaurant", name: b.name.en, alternateName: b.name.ar, telephone: b.phone, hasMap: b.maps, priceRange: "SAR",
         address: { "@type": "PostalAddress", streetAddress: b.address.en, addressLocality: "Jubail Industrial City", addressRegion: "Eastern Province", addressCountry: "SA" },
         openingHoursSpecification: [spec(b.hoursSpec)], areaServed: "Jubail Industrial City", image: url("assets/img/logo-600.webp"), sameAs: [B.instagram, B.tiktok, B.website], parentOrganization: { "@type": "Organization", name: "Grillo Group" } };
-      if (b.type !== "butcher") { o.servesCuisine = b.cuisine; o.menu = B.orderOnline; o.acceptsReservations = false; }
+      if (b.type !== "butcher") { o.servesCuisine = b.cuisine; o.menu = url("menu.html?branch=" + b.id); o.hasMenu = url("menu.html?branch=" + b.id); o.acceptsReservations = !!b.bookUrl; }
       if (b.lat) o.geo = { "@type": "GeoCoordinates", latitude: b.lat, longitude: b.lng };
       if (b.rating) o.aggregateRating = { "@type": "AggregateRating", ratingValue: b.rating.value, reviewCount: b.rating.count };
       out.push(o);
@@ -196,13 +379,14 @@
       out.push({ "@context": "https://schema.org", "@type": ["Caterer", "LocalBusiness"], name: "Grillo Events", alternateName: E.name.ar, description: "Party organization, buffets, slaughter (dhabaih) cooking and hospitality in Jubail Industrial City.", telephone: E.phone, hasMap: E.maps,
         geo: { "@type": "GeoCoordinates", latitude: E.lat, longitude: E.lng }, address: { "@type": "PostalAddress", addressLocality: "Jubail Industrial City", addressCountry: "SA" }, openingHoursSpecification: [spec(E.hoursSpec)], areaServed: "Jubail Industrial City", sameAs: [B.instagram, B.tiktok],
         makesOffer: E.offers.map(f => ({ "@type": "Offer", name: ar(f.tKey + "_t"), price: f.price, priceCurrency: "SAR" })) }); }
+    if (PAGE === "menu") out.unshift(menuJsonLd());
     if (PAGE === "home") out.push({ "@context": "https://schema.org", "@type": "Organization", name: "Grillo Group", alternateName: "مجموعة جريللو", foundingDate: "1995", telephone: B.phoneMain, url: B.domain || undefined, logo: url("assets/img/logo-600.webp"), sameAs: [B.instagram, B.tiktok, B.website] });
     const s = document.createElement("script"); s.type = "application/ld+json"; s.dataset.ld = 1; s.textContent = JSON.stringify(out); document.head.appendChild(s);
   }
   function metaTags() {
     const L = byCode(lang);
     const set = (sel, v) => { const e = $(sel); if (e) e.setAttribute("content", v); };
-    const desc = tt(PAGE === "home" ? "h_lead" : { restaurants: "cat_rest_d", events: "ev_lead", butcher: "bu_lead" }[PAGE]);
+    const desc = tt(PAGE === "home" ? "h_lead" : { restaurants: "cat_rest_d", events: "ev_lead", butcher: "bu_lead", menu: "menu_lead" }[PAGE]);
     set('meta[name=description]', desc + " " + (isAr() ? "الجبيل الصناعية" : "Jubail Industrial City")); set('meta[property="og:title"]', document.title); set('meta[property="og:description"]', desc); set('meta[property="og:locale"]', L.locale);
     set('meta[name=keywords]', D.seoKeywords[isAr() ? "ar" : "en"]);
   }
@@ -210,13 +394,14 @@
   /* ---------- render / events ---------- */
   function render() {
     renderShell();
-    ({ home: pageHome, restaurants: pageRestaurants, events: pageEvents, butcher: pageButcher })[PAGE]();
+    ({ home: pageHome, restaurants: pageRestaurants, events: pageEvents, butcher: pageButcher, menu: pageMenu })[PAGE]();
     metaTags(); jsonld();
     if (location.hash && !render.once) { render.once = 1; const t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(() => t.scrollIntoView(), 50); }
   }
   document.addEventListener("click", e => {
     const t = e.target.closest(".tab");
-    if (t) { tab = t.dataset.id; const m = menuHTML(); $("#menuTabs").innerHTML = m.tabs; $("#menuList").innerHTML = m.items; }
+    if (!t) return;
+    if (PAGE === "restaurants" && t.closest("#menuTabs")) { tab = t.dataset.id; const m = menuHTML(); $("#menuTabs").innerHTML = m.tabs; $("#menuList").innerHTML = m.items; }
   });
   shell(); applyLang(); render();
 })();
