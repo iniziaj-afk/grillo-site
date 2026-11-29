@@ -13,7 +13,7 @@ window.GRILLO = {
   "since": 1995,
   "phoneMain": "+966133476777",
   "phoneMainDisplay": "013 347 6777",
-  "whatsapp": "",
+  "whatsapp": "966581048070",
   "email": "cs@grillogo.com",
   "instagram": "https://instagram.com/grillo_aljubail",
   "tiktok": "https://www.tiktok.com/@grillorestgo",
