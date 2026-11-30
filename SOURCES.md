@@ -101,3 +101,16 @@ Listing photos downloaded from that Google Maps place (Nov 2026). Hero file is s
 | `assets/boats/03.webp` | listing photo (decorated table on the boat at the marina) | Gallery |
 
 Credit: photos from the business's Google Maps listing (Grillo Hire Boat). Confirm usage rights with the owner before launch. Not used: brochure/illustration yacht images under `grillo-ads`, a marina photo of a different vessel labelled "AL SHERA BOAT", and jet-ski / generic shoreline shots from the same listing.
+
+
+## Events page hero (Dec 2026)
+The foggy night photo of the outdoor "GRILLO EVENTS / جريللو للمناسبات" signboard (`grillo_events_sign.jpg`, previously `assets/photos/events/sign.webp`) was replaced at Ahmed's request with a branded Grillo Events composition.
+
+Design source (not in the repo): `/workspace/grillo-events-hero/make_hero.py` (and PNG previews in the same folder).
+
+| Site file | Role |
+|---|---|
+| `assets/photos/events/hero.webp` (2000×1180) | Events page hero (desktop, ≥800px) and events.html OG image |
+| `assets/photos/events/hero-mobile.webp` (1080×1350) | Events page hero on small screens |
+
+Artwork: official Grillo G mark (green ring + gold grill bars) from `grillo-ads/brand/logo.png`; bilingual Events lockup and service line (تنظيم حفلات · بوفيه · ذبائح · ضيافة) set in Cairo and Noto Kufi Arabic; brand gold #A58D43 and green #4C7356 on a deep-green gradient with a subtle grill-bar + star pattern; gold-framed banquet photo from `grillo-ads/events/thabayeh_photo.jpg` (the same real Events table already used for the homepage events card and the طبخ الذبيحة offer). No prices or phone numbers are baked into the image. The homepage events category card (`assets/hero/card-events.webp`) was already that banquet photo, not the sign, and was left unchanged.

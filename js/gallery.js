@@ -116,9 +116,6 @@ window.GALLERY = {
    "src": "assets/photos/gallery/events/fir-owner-041.webp"
   },
   {
-   "src": "assets/photos/gallery/events/sign.webp"
-  },
-  {
    "src": "assets/photos/gallery/events/thabayeh.webp"
   }
  ],
