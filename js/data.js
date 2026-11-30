@@ -31,7 +31,11 @@ window.GRILLO = {
   "validFrom": "2026-10-06",
   "validUntil": "2029-10-06",
   "branch": "fanateer",
-  "foodCategory": "E"
+  "foodCategory": "E",
+  "photo": "assets/cert/iso22000.webp",
+  "thumb": "assets/cert/iso22000-thumb.webp",
+  "thumbW": 300,
+  "thumbH": 423
  },
  "branches": [
   {

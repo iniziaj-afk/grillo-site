@@ -50,7 +50,11 @@
       <div><h4 id="fContactH"></h4><p><a id="fPhone"></a></p>${B.email ? `<p><a class="ltr" href="mailto:${esc(B.email)}">${esc(B.email)}</a></p>` : ""}<p><a href="${B.instagram}" target="_blank" rel="noopener">Instagram</a> · <a href="${B.tiktok}" target="_blank" rel="noopener">TikTok</a></p><p><a href="${B.website}" target="_blank" rel="noopener">${B.website.replace(/^https?:\/\//, "")}</a></p></div>
       <div><h4 id="fLegalH"></h4><p><span id="fCRl"></span>: <span id="fCR"></span></p><p><span id="fVATl"></span>: <span id="fVAT"></span></p><p class="small" id="fVatFoot"></p></div></div>
       <p class="copy">© <span id="yr"></span> <span id="fBrand"></span> — <span id="fDraft"></span></p></footer>
-      <div class="float"><a id="fabWa" class="fab wa" href="#" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a><a id="fabCall" class="fab call" href="${tel(B.phoneMain)}" aria-label="Call">📞</a></div>`);
+      <div class="float"><a id="fabWa" class="fab wa" href="#" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a><a id="fabCall" class="fab call" href="${tel(B.phoneMain)}" aria-label="Call">📞</a></div>
+      <div id="isoLightbox" class="iso-lb" hidden role="dialog" aria-modal="true">
+        <button type="button" class="iso-lb-close" id="isoLbClose" data-iso-close aria-label="Close">×</button>
+        <img id="isoLbImg" src="" alt="" width="1200" height="1691">
+      </div>`);
     $("#langSel").addEventListener("change", e => setLang(e.target.value));
   }
   function renderShell() {
@@ -59,6 +63,9 @@
     $("#footTag").textContent = tt("foot_tag"); $("#fContactH").textContent = tt("contact_h"); $("#fLegalH").textContent = tt("legal_h");
     const fIso = $("#fIso");
     if (fIso) fIso.innerHTML = isoChip(PAGE === "home" ? "#quality" : "index.html#quality");
+    const lbImg = $("#isoLbImg"), lbClose = $("#isoLbClose"), C = D.certification;
+    if (lbImg && C && C.photo) { lbImg.src = C.photo; lbImg.alt = tt("iso_photo_alt"); }
+    if (lbClose) lbClose.setAttribute("aria-label", tt("iso_close"));
     $("#fPhone").href = tel(B.phoneMain); $("#fPhone").textContent = B.phoneMainDisplay; $("#fPhone").className = "ltr";
     $("#fCRl").textContent = tt("cr"); $("#fVATl").textContent = tt("vat");
     $("#fCR").innerHTML = B.cr || ph(tt("tbd")); $("#fVAT").innerHTML = B.vat || ph(tt("tbd"));
@@ -131,8 +138,14 @@
   function isoSection() {
     const C = D.certification;
     if (!C) return "";
+    const photo = C.thumb ? `<figure class="iso-photo-wrap">
+        <button type="button" class="iso-photo" data-iso-open aria-haspopup="dialog" aria-controls="isoLightbox">
+          <img src="${esc(C.thumb)}" alt="${esc(tt("iso_photo_alt"))}" width="${C.thumbW || 300}" height="${C.thumbH || 423}" loading="lazy">
+        </button>
+        <figcaption class="iso-photo-cap">${esc(tt("iso_view"))}</figcaption>
+      </figure>` : `<div class="iso-seal" aria-hidden="true"><b>ISO</b><small>22000:2018</small></div>`;
     return sec("quality", "iso-sec", `<div class="iso-panel">
-      <div class="iso-seal" aria-hidden="true"><b>ISO</b><small>22000:2018</small></div>
+      ${photo}
       <div class="iso-copy">
         <h2>${esc(tt("iso_h"))}</h2>
         <p class="iso-lead">${esc(tt("iso_lead"))}</p>
@@ -432,10 +445,37 @@
     metaTags(); jsonld();
     if (location.hash && !render.once) { render.once = 1; const t = document.getElementById(location.hash.slice(1)); if (t) setTimeout(() => t.scrollIntoView(), 50); }
   }
+  let isoLbPrevFocus = null;
+  function isoLbOpen() {
+    const box = $("#isoLightbox"), C = D.certification;
+    if (!box || !C || !C.photo) return;
+    isoLbPrevFocus = document.activeElement;
+    box.hidden = false;
+    document.body.classList.add("iso-lb-open");
+    const close = $("#isoLbClose");
+    if (close) close.focus();
+  }
+  function isoLbClose() {
+    const box = $("#isoLightbox");
+    if (!box || box.hidden) return;
+    box.hidden = true;
+    document.body.classList.remove("iso-lb-open");
+    if (isoLbPrevFocus && typeof isoLbPrevFocus.focus === "function") isoLbPrevFocus.focus();
+    isoLbPrevFocus = null;
+  }
   document.addEventListener("click", e => {
+    if (e.target.closest("[data-iso-open]")) { e.preventDefault(); isoLbOpen(); return; }
+    const box = $("#isoLightbox");
+    if (box && !box.hidden && (e.target.closest("[data-iso-close]") || e.target === box)) { isoLbClose(); return; }
     const t = e.target.closest(".tab");
     if (!t) return;
     if (PAGE === "restaurants" && t.closest("#menuTabs")) { tab = t.dataset.id; const m = menuHTML(); $("#menuTabs").innerHTML = m.tabs; $("#menuList").innerHTML = m.items; }
+  });
+  document.addEventListener("keydown", e => {
+    const box = $("#isoLightbox");
+    if (!box || box.hidden) return;
+    if (e.key === "Escape") { e.preventDefault(); isoLbClose(); }
+    if (e.key === "Tab") { e.preventDefault(); const c = $("#isoLbClose"); if (c) c.focus(); }
   });
   shell(); applyLang(); render();
 })();
