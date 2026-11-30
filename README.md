@@ -2,7 +2,7 @@
 
 Mobile-first static site. **No build step, no server code** — upload the folder root to any static host (Vercel / Netlify / Cloudflare Pages / S3 / plain nginx). All paths are relative.
 
-Pages: `index.html` (group home with 3 category cards) · `restaurants.html` (Al-Fanateer + Al-Firdous, delivery, menu highlights) · `menu.html` (full restaurant menu for both branches; deep links `?branch=fanateer` and `?branch=firdous`) · `events.html` (Grillo Events, offers, WhatsApp booking form) · `butcher.html` (Grillo Butcher).
+Pages: `index.html` (group home with 3 category cards and a Quality & Food Safety section for the Al-Fanateer ISO 22000:2018 certificate) · `restaurants.html` (Al-Fanateer + Al-Firdous, delivery, menu highlights) · `menu.html` (full restaurant menu for both branches; deep links `?branch=fanateer` and `?branch=firdous`) · `events.html` (Grillo Events, offers, WhatsApp booking form) · `butcher.html` (Grillo Butcher).
 
 ## Edit content
 | What | Where |
@@ -27,7 +27,7 @@ WhatsApp booking messages are always sent in Arabic (staff language) and mention
 Brand fonts are self-hosted subsets (`assets/fonts/`): **Cairo** (headings, prices) and **Noto Kufi Arabic** (body). Per-script Noto families (Korean/Japanese/Chinese/Urdu Nastaliq/Devanagari/Bengali/Malayalam) are loaded from Google Fonts **only when that language is selected**. To self-host them instead, drop WOFF2 files in `assets/fonts/` and replace the `gfont` entries in `js/i18n.js`.
 
 ## SEO
-Per-page title/description, Arabic/English meta + keywords for الجبيل الصناعية, `hreflang` for all 10 languages (+ x-default, canonical), Open Graph. JSON-LD (generated in `js/app.js` from `data.js` / `menu-data.js`): `Restaurant` ×2 (with `hasMenu` pointing at `menu.html?branch=…`), `Menu` on the menu page, `ButcherShop`, `Caterer/LocalBusiness` (Grillo Events, with the two offers), `Organization` on home. Set the real domain before launch (see above).
+Per-page title/description, Arabic/English meta + keywords for الجبيل الصناعية, `hreflang` for all 10 languages (+ x-default, canonical), Open Graph. JSON-LD (generated in `js/app.js` from `data.js` / `menu-data.js`): `Restaurant` ×2 (with `hasMenu` pointing at `menu.html?branch=…`; Al-Fanateer also has `award` / `hasCredential` for ISO 22000:2018), `Menu` on the menu page, `ButcherShop`, `Caterer/LocalBusiness` (Grillo Events, with the two offers), `Organization` on home. Set the real domain before launch (see above).
 
 ## Data provenance
 See `SOURCES.md`.

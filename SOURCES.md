@@ -12,6 +12,7 @@
 - Ordering: https://order.grillogo.com/m (menu https://order.grillogo.com/). Keeta link and table booking (https://widget.servmeco.com/?oid=1276, Fanateer): from the Google listings.
 - Talabat (Al-Firdous, https://www.talabat.com/ar/ksa/restaurant/16220/grillo--al-fardous and the English `/ksa/` URL): not used for prices. On 29 Nov 2026 both restaurant URLs returned HTTP 307 to the Talabat country homepage (`/ar/ksa`, `/ksa`); JSON/API probes returned 404 or the same homepage. No item prices could be cross-checked.
 - Instagram @grillo_aljubail (Google listing); TikTok @grillorestgo (owner).
+- ISO 22000:2018 certificate SA26/00000112 (SGS United Kingdom Ltd.), Al-Fanateer branch only (Alkhamis Road, Fanateer, Al Jubail 35811): provided by Ahmed (certificate photo), 30 Nov 2026. Valid 06 October 2026–06 October 2029, subject to satisfactory surveillance audits. Food Category E (catering/food service). Site uses a text/CSS badge only — no SGS, UKAS or IAF logos.
 - CR 2055104363: shown in the grillogo.com footer (legal name مطعم ركن مشوي الجديد لتقديم الوجبات) — confirm.
 - Placeholders: WhatsApp number, email, VAT number, final domain.
 

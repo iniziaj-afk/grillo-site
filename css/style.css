@@ -170,3 +170,23 @@ footer .flogo{width:110px;background:#fff;border-radius:14px;padding:6px}footer 
 .cat-block .menu-list{margin-top:0}
 .branch-switch{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}
 @media(min-width:800px){#menuTabsFull.tabs{flex-wrap:wrap;overflow:visible;padding-bottom:8px}}
+
+
+/* ISO 22000 quality section — text/CSS badge only, no SGS/UKAS/IAF logos */
+.sec.iso-sec{max-width:none;background:linear-gradient(160deg,#eef4ef 0%,#f6f4ec 100%)}
+.sec.iso-sec>*{max-width:var(--maxw);margin-inline:auto}
+.iso-panel{display:grid;gap:20px;align-items:center;background:#fff;border-radius:var(--radius);padding:22px 20px;border:1px solid var(--c-line);border-top:5px solid var(--c-gold);box-shadow:0 4px 18px #0001}
+@media(min-width:800px){.iso-panel{grid-template-columns:auto 1fr;gap:28px;padding:28px 32px}}
+.iso-seal{width:124px;height:124px;margin:0 auto;border-radius:50%;display:grid;place-items:center;text-align:center;background:var(--c-green);color:#fff;border:6px solid var(--c-gold);box-shadow:0 0 0 4px #fff,0 0 0 6px var(--c-gold-l);font-family:var(--font-head);line-height:1.15;flex:none}
+.iso-seal b{display:block;font-size:1.45rem;letter-spacing:.06em}
+.iso-seal small{display:block;color:var(--c-gold-l);font-weight:700;font-size:.78rem}
+.iso-copy h2{margin-top:0}
+.iso-lead{font-size:1.08rem;font-weight:700;color:var(--c-green-d);margin:.15em 0 .7em}
+.iso-facts{list-style:none;padding:0;margin:0 0 10px;display:grid;gap:6px}
+.iso-facts li{padding:0}
+.iso-facts .lbl{color:var(--c-muted);font-size:.85rem;margin-inline-end:6px}
+.iso-chip{display:inline-flex;align-items:center;gap:8px;align-self:flex-start;margin-top:2px;border:2px solid var(--c-gold);background:#fff;color:var(--c-green-d);border-radius:99px;padding:3px 12px 3px 4px;font-family:var(--font-head);font-weight:800;font-size:.8rem;text-decoration:none;line-height:1.2;width:max-content}
+html[dir=rtl] .iso-chip{padding:3px 4px 3px 12px}
+.iso-chip .iso-dot{width:26px;height:26px;border-radius:50%;background:var(--c-green);color:var(--c-gold-l);display:grid;place-items:center;font-size:.55rem;font-weight:900;letter-spacing:-.02em;flex:none}
+.iso-foot{margin-top:10px}
+.iso-foot .iso-chip{box-shadow:none}

@@ -24,6 +24,15 @@ window.GRILLO = {
   "vat": "300484599700003",
   "domain": ""
  },
+ "certification": {
+  "standard": "ISO 22000:2018",
+  "number": "SA26/00000112",
+  "issuer": "SGS United Kingdom Ltd.",
+  "validFrom": "2026-10-06",
+  "validUntil": "2029-10-06",
+  "branch": "fanateer",
+  "foodCategory": "E"
+ },
  "branches": [
   {
    "id": "fanateer",
