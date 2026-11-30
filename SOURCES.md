@@ -79,3 +79,25 @@ Collected by the Maps Manager into `/workspace/grillo-photos/<branch>/` (source 
 | `assets/photos/gallery/events/fir-owner-029.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_021.jpg`) |
 | `assets/photos/gallery/events/fir-owner-014.webp` | Google Maps listing photo, Grillo firdous (`grillo-photos/firdous/owner_006.jpg`) |
 Credit: © Grillo (photos from the business's Google Maps listings). Confirm usage rights with the owner before launch.
+
+
+## Boat trips (Grillo Hire Boat)
+Verified from the official Google Maps listing on 30 Nov 2026 (https://maps.app.goo.gl/5ezCMCaEu98GxvXU6, place id `0x3e350f2f2db823a5:0x64015abdc1cb2de2`), confirmed by Ahmed:
+- Name: Grillo Hire Boat / مطاعم جريللو للرحلات البحرية
+- Address: الصناعية (Al Sinaiyah), Al Jubail 35811, Saudi Arabia
+- Plus code: 4HP9+5X
+- Coordinates: 27.1353966, 49.5698966 (from the resolved Maps place URL)
+- Booking WhatsApp on the website: 966581048070 (Ahmed). The listing also shows +966 53 180 0706; that number is not used on the site.
+- Hours, package prices, and capacity are **not** published (not independently confirmed as current for the site).
+
+### Photos
+Listing photos downloaded from that Google Maps place (Nov 2026). Hero file is swap-ready: replace `assets/boats/hero.webp` to change the main image without other code changes.
+
+| Site file | Source (Maps listing photo) | Description |
+|---|---|---|
+| `assets/boats/hero.webp` | listing photo (food table + open sea, long edge 1200) | Main / swap-ready image |
+| `assets/boats/01.webp` | listing photo (dining setup on the boat at the marina) | Gallery |
+| `assets/boats/02.webp` | listing photo (boat deck underway) | Gallery |
+| `assets/boats/03.webp` | listing photo (decorated table on the boat at the marina) | Gallery |
+
+Credit: photos from the business's Google Maps listing (Grillo Hire Boat). Confirm usage rights with the owner before launch. Not used: brochure/illustration yacht images under `grillo-ads`, a marina photo of a different vessel labelled "AL SHERA BOAT", and jet-ski / generic shoreline shots from the same listing.
