@@ -46,7 +46,7 @@
       <select id="langSel" class="langsel" aria-label="Language">${langs.map(l => `<option value="${l.code}">${l.name}</option>`).join("")}</select></div>
       <nav class="nav" id="nav"></nav></header>`);
     document.body.insertAdjacentHTML("beforeend", `<footer id="contact"><div class="foot-in">
-      <div><img class="flogo" src="assets/img/logo-300.webp" alt="Grillo" width="110" height="88"><p id="footTag"></p></div>
+      <div><img class="flogo" src="assets/img/logo-300.webp" alt="Grillo" width="110" height="88"><p id="footTag"></p><p id="fIso" class="iso-foot"></p></div>
       <div><h4 id="fContactH"></h4><p><a id="fPhone"></a></p>${B.email ? `<p><a class="ltr" href="mailto:${esc(B.email)}">${esc(B.email)}</a></p>` : ""}<p><a href="${B.instagram}" target="_blank" rel="noopener">Instagram</a> · <a href="${B.tiktok}" target="_blank" rel="noopener">TikTok</a></p><p><a href="${B.website}" target="_blank" rel="noopener">${B.website.replace(/^https?:\/\//, "")}</a></p></div>
       <div><h4 id="fLegalH"></h4><p><span id="fCRl"></span>: <span id="fCR"></span></p><p><span id="fVATl"></span>: <span id="fVAT"></span></p><p class="small" id="fVatFoot"></p></div></div>
       <p class="copy">© <span id="yr"></span> <span id="fBrand"></span> — <span id="fDraft"></span></p></footer>
@@ -57,6 +57,8 @@
     $("#langSel").value = lang; $("#brandName").textContent = tt("brand");
     $("#nav").innerHTML = NAV.map(([h, k, id]) => `<a href="${h}" ${id === PAGE ? 'aria-current="page"' : ""}>${tt(k)}</a>`).join("") + `<a href="#contact">${tt("nav_contact")}</a>`;
     $("#footTag").textContent = tt("foot_tag"); $("#fContactH").textContent = tt("contact_h"); $("#fLegalH").textContent = tt("legal_h");
+    const fIso = $("#fIso");
+    if (fIso) fIso.innerHTML = isoChip(PAGE === "home" ? "#quality" : "index.html#quality");
     $("#fPhone").href = tel(B.phoneMain); $("#fPhone").textContent = B.phoneMainDisplay; $("#fPhone").className = "ltr";
     $("#fCRl").textContent = tt("cr"); $("#fVATl").textContent = tt("vat");
     $("#fCR").innerHTML = B.cr || ph(tt("tbd")); $("#fVAT").innerHTML = B.vat || ph(tt("tbd"));
@@ -78,7 +80,9 @@
   const typeBadge = b => b.type === "butcher" ? `<span class="badge">${tt("t_butcher")}</span>` : `<span class="badge g">${tt("t_restaurant")}</span>`;
   function branchCard(b) {
     const wa = waLink(`السلام عليكم، أرغب بالاستفسار — ${b.name.ar}`);
+    const certChip = (D.certification && D.certification.branch === b.id) ? isoChip(PAGE === "home" ? "#quality" : "index.html#quality") : "";
     return `<article class="card" id="b-${b.id}">${typeBadge(b)}<h3>${esc(nm(b.name))}</h3>${!isAr() ? `<div class="small note">${esc(b.name.ar)}</div>` : ""}
+      ${certChip}
       <div>📍 ${esc(nm(b.address))}</div>${b.plusCode ? `<div class="small note">Plus code: <span class="ltr">${b.plusCode}</span></div>` : ""}
       <div>🕒 ${hoursTxt(b.hoursSpec)}</div><div>📞 ${phoneLink(b.phone, b.phoneDisplay)}</div>
       ${b.rating ? `<div class="small note ltr">★ ${b.rating.value} (${pn(b.rating.count)})</div>` : ""}
@@ -118,6 +122,30 @@
     }).join("");
   }
   const sec = (id, cls, inner) => `<section id="${id}" class="sec ${cls || ""}">${inner}</section>`;
+  function isoChip(href) {
+    const C = D.certification;
+    if (!C) return "";
+    const a = href ? ` href="${esc(href)}"` : "";
+    return `<a class="iso-chip"${a} title="${esc(tt("iso_lead"))}"><span class="iso-dot">ISO</span><span>${esc(tt("iso_badge"))}</span></a>`;
+  }
+  function isoSection() {
+    const C = D.certification;
+    if (!C) return "";
+    return sec("quality", "iso-sec", `<div class="iso-panel">
+      <div class="iso-seal" aria-hidden="true"><b>ISO</b><small>22000:2018</small></div>
+      <div class="iso-copy">
+        <h2>${esc(tt("iso_h"))}</h2>
+        <p class="iso-lead">${esc(tt("iso_lead"))}</p>
+        <ul class="iso-facts">
+          <li><span class="lbl">${esc(tt("iso_no_l"))}</span> <b class="ltr">${esc(C.number)}</b></li>
+          <li>${esc(tt("iso_issuer"))} <span class="ltr">${esc(C.issuer)}</span></li>
+          <li>${esc(tt("iso_valid"))}</li>
+          <li>${esc(tt("iso_cat"))}</li>
+        </ul>
+        <p class="note">${esc(tt("iso_scope"))}</p>
+      </div>
+    </div>`);
+  }
 
   /* ---------- pages ---------- */
   function pageHome() {
@@ -131,6 +159,7 @@
       <div class="cat-in"><h3>${tt(covers[c.id][0])}</h3><p>${tt(covers[c.id][1])}</p><span class="btn btn-gold">${tt("view")}</span></div></a>`).join("")}</div>
     ${sec("offers", "", `<h2>${tt("offers_h")}</h2><div class="offers">${D.offers.map(offerCard).join("")}</div>`)}
     ${sec("branches", "alt", `<h2>${tt("branches_h")}</h2><div class="cards">${D.branches.map(branchCard).join("")}</div>`)}
+    ${isoSection()}
     ${sec("delivery", "", `<h2>${tt("dl_h")}</h2><div class="dl"><a href="${B.orderOnline}" target="_blank" rel="noopener">${tt("order_online")}<small>order.grillogo.com</small></a>${deliveryBtns()}</div>`)}
     ${sec("gallery", "alt", `<h2>${tt("gal_h")}</h2>${galleryHTML(["food", "events", "offers"])}<p class="note small">${tt("gal_note")}</p>`)}`;
   }
@@ -373,6 +402,11 @@
       if (b.type !== "butcher") { o.servesCuisine = b.cuisine; o.menu = url("menu.html?branch=" + b.id); o.hasMenu = url("menu.html?branch=" + b.id); o.acceptsReservations = !!b.bookUrl; }
       if (b.lat) o.geo = { "@type": "GeoCoordinates", latitude: b.lat, longitude: b.lng };
       if (b.rating) o.aggregateRating = { "@type": "AggregateRating", ratingValue: b.rating.value, reviewCount: b.rating.count };
+      if (D.certification && D.certification.branch === b.id) {
+        const C = D.certification;
+        o.award = C.standard + " — " + C.issuer + " (" + C.number + ")";
+        o.hasCredential = { "@type": "EducationalOccupationalCredential", name: C.standard, credentialCategory: "certification", recognizedBy: { "@type": "Organization", name: C.issuer }, identifier: C.number, validFrom: C.validFrom, expires: C.validUntil };
+      }
       out.push(o);
     });
     if (want.includes("events")) { const E = D.events;
