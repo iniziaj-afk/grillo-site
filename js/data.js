@@ -37,6 +37,28 @@ window.GRILLO = {
   "thumbW": 300,
   "thumbH": 423
  },
+
+ "boats": {
+  "name": {
+   "ar": "مطاعم جريللو للرحلات البحرية",
+   "en": "Grillo Hire Boat"
+  },
+  "address": {
+   "ar": "الصناعية، الجبيل 35811",
+   "en": "Al Sinaiyah, Al Jubail 35811"
+  },
+  "lat": 27.1353966,
+  "lng": 49.5698966,
+  "plusCode": "4HP9+5X",
+  "maps": "https://maps.app.goo.gl/5ezCMCaEu98GxvXU6",
+  "placeId": "0x3e350f2f2db823a5:0x64015abdc1cb2de2",
+  "photos": [
+   { "src": "assets/boats/hero.webp", "w": 675, "h": 1200, "altKey": "boats_alt_hero" },
+   { "src": "assets/boats/01.webp", "w": 675, "h": 1200, "altKey": "boats_alt_setup" },
+   { "src": "assets/boats/02.webp", "w": 900, "h": 1200, "altKey": "boats_alt_deck" },
+   { "src": "assets/boats/03.webp", "w": 675, "h": 1200, "altKey": "boats_alt_table" }
+  ]
+ },
  "branches": [
   {
    "id": "fanateer",

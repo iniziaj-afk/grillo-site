@@ -202,3 +202,27 @@ html[dir=rtl] .iso-chip{padding:3px 4px 3px 12px}
 .iso-lb-close{position:fixed;top:10px;inset-inline-end:10px;width:44px;height:44px;border:0;border-radius:50%;background:var(--c-gold);color:#fff;font:800 1.6rem/1 var(--font-head);cursor:pointer;z-index:81;box-shadow:0 4px 14px #0005}
 .iso-lb-close:focus{outline:3px solid #fff;outline-offset:2px}
 body.iso-lb-open{overflow:hidden}
+
+/* floating WhatsApp glyph */
+.fab.wa{color:#fff}
+.fab.wa svg{width:28px;height:28px;display:block}
+.btn-wa{background:#25D366;color:#fff;border-color:#25D366}
+.btn-wa svg{width:18px;height:18px;flex:none}
+
+/* boats / sea-trips homepage section */
+.sec.boats-sec{max-width:none;background:linear-gradient(160deg,#eef4ef 0%,#f6f4ec 100%)}
+.sec.boats-sec>*{max-width:var(--maxw);margin-inline:auto}
+.boats-panel{display:grid;gap:22px;background:#fff;border-radius:var(--radius);padding:22px 20px;border:1px solid var(--c-line);border-top:5px solid var(--c-gold);box-shadow:0 4px 18px #0001}
+@media(min-width:800px){.boats-panel{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:28px;padding:28px 32px;align-items:center}}
+.boats-copy h2{margin:0 0 .25em;color:var(--c-green-d)}
+.boats-kicker{color:var(--c-gold);font-weight:800;margin:0 0 4px}
+.boats-name{margin:.15em 0 0;font-weight:700;color:var(--c-green)}
+.boats-name .note{display:block;font-weight:600}
+.boats-lead{margin:.35em 0 0}
+.boats-addr{margin:.7em 0 0}
+.boats-cta{margin-top:14px;padding-top:0}
+.boats-hero{margin:0;border-radius:14px;overflow:hidden;border:3px solid var(--c-gold);box-shadow:0 4px 18px #0002}
+.boats-hero img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;display:block}
+.boats-thumbs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.boats-thumbs img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:12px}
+.boats-ph{aspect-ratio:3/4;border-radius:14px;background:linear-gradient(160deg,var(--c-green-d),var(--c-green));border:3px solid var(--c-gold)}

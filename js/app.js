@@ -25,6 +25,8 @@
   const IMG_LOGO = "assets/img/logo-600.webp";
   const assetUrl = p => B.domain ? B.domain + "/" + p : p;
 
+  const WA_ICON = `<svg class="wa-ico" viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" focusable="false"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.435 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>`;
+
   /* ---------- language handling ---------- */
   function applyLang() {
     const L = byCode(lang);
@@ -50,7 +52,7 @@
       <div><h4 id="fContactH"></h4><p><a id="fPhone"></a></p>${B.email ? `<p><a class="ltr" href="mailto:${esc(B.email)}">${esc(B.email)}</a></p>` : ""}<p><a href="${B.instagram}" target="_blank" rel="noopener">Instagram</a> · <a href="${B.tiktok}" target="_blank" rel="noopener">TikTok</a></p><p><a href="${B.website}" target="_blank" rel="noopener">${B.website.replace(/^https?:\/\//, "")}</a></p></div>
       <div><h4 id="fLegalH"></h4><p><span id="fCRl"></span>: <span id="fCR"></span></p><p><span id="fVATl"></span>: <span id="fVAT"></span></p><p class="small" id="fVatFoot"></p></div></div>
       <p class="copy">© <span id="yr"></span> <span id="fBrand"></span> — <span id="fDraft"></span></p></footer>
-      <div class="float"><a id="fabWa" class="fab wa" href="#" aria-label="WhatsApp" target="_blank" rel="noopener">💬</a><a id="fabCall" class="fab call" href="${tel(B.phoneMain)}" aria-label="Call">📞</a></div>
+      <div class="float"><a id="fabWa" class="fab wa" href="#" aria-label="WhatsApp" target="_blank" rel="noopener">${WA_ICON}</a><a id="fabCall" class="fab call" href="${tel(B.phoneMain)}" aria-label="Call">📞</a></div>
       <div id="isoLightbox" class="iso-lb" hidden role="dialog" aria-modal="true">
         <button type="button" class="iso-lb-close" id="isoLbClose" data-iso-close aria-label="Close">×</button>
         <img id="isoLbImg" src="" alt="" width="1200" height="1691">
@@ -70,7 +72,7 @@
     $("#fCRl").textContent = tt("cr"); $("#fVATl").textContent = tt("vat");
     $("#fCR").innerHTML = B.cr || ph(tt("tbd")); $("#fVAT").innerHTML = B.vat || ph(tt("tbd"));
     $("#fVatFoot").textContent = tt("vat_foot"); $("#yr").textContent = new Date().getFullYear(); $("#fBrand").textContent = tt("brand"); $("#fDraft").textContent = tt("draft");
-    const fw = $("#fabWa"); fw.classList.toggle("dim", !B.whatsapp);
+    const fw = $("#fabWa"); fw.classList.toggle("dim", !B.whatsapp); fw.setAttribute("aria-label", tt("wa"));
     if (B.whatsapp) { fw.href = waLink(""); fw.onclick = null; } else { fw.href = "#"; fw.onclick = e => { e.preventDefault(); const f = $("#evForm"); if (f) f.scrollIntoView(); else location.href = "events.html#book"; }; }
     const titleKey = PAGE === "home" ? "h_h1" : { restaurants: "cat_rest", events: "cat_ev", butcher: "cat_bu", menu: "menu_h" }[PAGE];
     let titleBit = tt(titleKey);
@@ -161,6 +163,36 @@
   }
 
   /* ---------- pages ---------- */
+  function boatsSection() {
+    const H = D.boats;
+    if (!H) return "";
+    const photos = H.photos || [];
+    const hero = photos[0];
+    const rest = photos.slice(1);
+    const wa = waLink(tt("boats_wa_msg"));
+    const heroImg = hero
+      ? `<figure class="boats-hero"><img src="${esc(hero.src)}" alt="${esc(tt(hero.altKey))}" width="${hero.w}" height="${hero.h}" loading="lazy"></figure>`
+      : `<div class="boats-ph" role="img" aria-label="${esc(tt("boats_h"))}"></div>`;
+    const thumbs = rest.length
+      ? `<div class="boats-thumbs">${rest.map(p => `<img src="${esc(p.src)}" alt="${esc(tt(p.altKey))}" width="${p.w}" height="${p.h}" loading="lazy">`).join("")}</div>`
+      : "";
+    const sub = nm2(H.name) ? `<span class="small note ltr">${esc(nm2(H.name))}</span>` : "";
+    return sec("boats", "boats-sec", `<div class="boats-panel">
+      <div class="boats-copy">
+        <p class="kicker boats-kicker">${esc(tt("boats_kicker"))}</p>
+        <h2>${esc(tt("boats_h"))}</h2>
+        <p class="boats-name">${esc(nm(H.name))}${sub}</p>
+        <p class="lead boats-lead">${esc(tt("boats_lead"))}</p>
+        <p class="boats-addr">📍 ${esc(nm(H.address))}${H.plusCode ? ` · <span class="ltr">${esc(H.plusCode)}</span>` : ""}</p>
+        <div class="row boats-cta">
+          <a class="btn btn-g" href="${esc(H.maps)}" target="_blank" rel="noopener">${esc(tt("map"))}</a>
+          <a class="btn btn-wa"${B.whatsapp ? ` href="${wa}" target="_blank" rel="noopener"` : ` aria-disabled="true" href="#"`}>${WA_ICON}<span>${esc(tt("boats_book"))}</span></a>
+        </div>
+      </div>
+      <div class="boats-media">${heroImg}${thumbs}</div>
+    </div>`);
+  }
+
   function pageHome() {
     const covers = { restaurants: ["cat_rest", "cat_rest_d"], events: ["cat_ev", "cat_ev_d"], butcher: ["cat_bu", "cat_bu_d"] };
     $("#app").innerHTML = `
@@ -170,6 +202,7 @@
       <div class="cta"><a class="btn btn-gold" href="${B.orderOnline}" target="_blank" rel="noopener">${tt("order_online")}</a><a class="btn btn-o" href="events.html#book">${tt("form_h")}</a></div></div></section>
     <div class="cats" style="margin-top:-24px">${D.categories.map(c => `<a class="cat ${c.id}" href="${c.page}">${c.cover ? `<img src="${c.cover}" alt="" loading="lazy" width="800" height="533">` : `<img class="big-ico" src="assets/img/emblem-96.webp" alt="">`}
       <div class="cat-in"><h3>${tt(covers[c.id][0])}</h3><p>${tt(covers[c.id][1])}</p><span class="btn btn-gold">${tt("view")}</span></div></a>`).join("")}</div>
+    ${boatsSection()}
     ${sec("offers", "", `<h2>${tt("offers_h")}</h2><div class="offers">${D.offers.map(offerCard).join("")}</div>`)}
     ${sec("branches", "alt", `<h2>${tt("branches_h")}</h2><div class="cards">${D.branches.map(branchCard).join("")}</div>`)}
     ${isoSection()}
@@ -427,6 +460,14 @@
         geo: { "@type": "GeoCoordinates", latitude: E.lat, longitude: E.lng }, address: { "@type": "PostalAddress", addressLocality: "Jubail Industrial City", addressCountry: "SA" }, openingHoursSpecification: [spec(E.hoursSpec)], areaServed: "Jubail Industrial City", sameAs: [B.instagram, B.tiktok],
         makesOffer: E.offers.map(f => ({ "@type": "Offer", name: ar(f.tKey + "_t"), price: f.price, priceCurrency: "SAR" })) }); }
     if (PAGE === "menu") out.unshift(menuJsonLd());
+    if (PAGE === "home" && D.boats) {
+      const H = D.boats;
+      const o = { "@context": "https://schema.org", "@type": "LocalBusiness", name: H.name.en, alternateName: H.name.ar, description: (I.t.en.boats_lead || tt("boats_lead")), hasMap: H.maps,
+        address: { "@type": "PostalAddress", streetAddress: H.address.en, addressLocality: "Jubail", addressRegion: "Eastern Province", postalCode: "35811", addressCountry: "SA" },
+        areaServed: "Jubail Industrial City", image: (H.photos && H.photos[0]) ? url(H.photos[0].src) : url("assets/img/logo-600.webp"), sameAs: [B.instagram, B.tiktok, B.website], parentOrganization: { "@type": "Organization", name: "Grillo Group" } };
+      if (H.lat) o.geo = { "@type": "GeoCoordinates", latitude: H.lat, longitude: H.lng };
+      out.push(o);
+    }
     if (PAGE === "home") out.push({ "@context": "https://schema.org", "@type": "Organization", name: "Grillo Group", alternateName: "مجموعة جريللو", foundingDate: "1995", telephone: B.phoneMain, url: B.domain || undefined, logo: url("assets/img/logo-600.webp"), sameAs: [B.instagram, B.tiktok, B.website] });
     const s = document.createElement("script"); s.type = "application/ld+json"; s.dataset.ld = 1; s.textContent = JSON.stringify(out); document.head.appendChild(s);
   }
