@@ -52,7 +52,7 @@ ar: {
   bu_event:"تحتاج ذبيحة لمناسبتك؟ اطلبها من الملحمة، ونطبخها لك عند جريللو للمناسبات.", bu_event_btn:"عرض المناسبات",
   dl_h:"اطلب التوصيل", gal_h:"معرض الصور", gal_note:"صور الفروع والأطباق والمناسبات تُضاف هنا عند توفّرها.", photo:"صورة",
   foot_tag:"مشويات عربية وأطباق محلية متنوعة، منذ 1995.", contact_h:"تواصل معنا", legal_h:"البيانات النظامية", cr:"السجل التجاري", vat:"الرقم الضريبي", vat_foot:"الأسعار شاملة ضريبة القيمة المضافة.", draft:"نسخة معاينة أولية", lang_label:"اللغة",
-  iso_h:"جودة وسلامة الغذاء", iso_lead:"فرع الفناتير حاصل على شهادة ISO 22000:2018", iso_issuer:"صادرة عن", iso_no_l:"رقم الشهادة", iso_valid:"صالحة من 6 أكتوبر 2026 حتى 6 أكتوبر 2029، بشرط نجاح تدقيقات المراقبة", iso_scope:"تحضير وتقديم الأكل الجاهز كامل الطبخ: دواجن، لحم ضأن، ولحم بقري مثل البرجر والكباب والستيك، شاورما، سمك، رز، أكلات عربية، مقبلات، وعصيرات طازجة.", iso_cat:"فئة الغذاء E — تموين وخدمات غذائية", iso_badge:"ISO 22000:2018"
+  iso_h:"جودة وسلامة الغذاء", iso_lead:"فرع الفناتير حاصل على شهادة ISO 22000:2018", iso_issuer:"صادرة عن", iso_no_l:"رقم الشهادة", iso_valid:"صالحة من 6 أكتوبر 2026 حتى 6 أكتوبر 2029، بشرط نجاح تدقيقات المراقبة", iso_scope:"تحضير وتقديم الأكل الجاهز كامل الطبخ: دواجن، لحم ضأن، ولحم بقري مثل البرجر والكباب والستيك، شاورما، سمك، رز، أكلات عربية، مقبلات، وعصيرات طازجة.", iso_cat:"فئة الغذاء E — تموين وخدمات غذائية", iso_badge:"ISO 22000:2018", iso_photo_alt:"صورة شهادة ISO 22000 لفرع الفناتير", iso_view:"عرض الشهادة", iso_close:"إغلاق"
 },
 en: {
   book_table:"Book a table", brand:"Grillo", nav_home:"Home", nav_rest:"Restaurants", nav_events:"Events", nav_butcher:"Butcher", nav_contact:"Contact", nav_menu:"Menu",
@@ -88,7 +88,7 @@ en: {
   bu_event:"Need a sheep for your occasion? Order it here and we cook it at Grillo Events.", bu_event_btn:"See Events",
   dl_h:"Order delivery", gal_h:"Gallery", gal_note:"Photos of the branches, dishes and events will be added here.", photo:"Photo",
   foot_tag:"Arabic grills and diverse local dishes, since 1995.", contact_h:"Contact us", legal_h:"Legal details", cr:"Commercial Reg.", vat:"VAT No.", vat_foot:"Prices include VAT.", draft:"Draft preview", lang_label:"Language",
-  iso_h:"Quality & Food Safety", iso_lead:"The Al-Fanateer branch is certified to ISO 22000:2018", iso_issuer:"Issued by", iso_no_l:"Certificate no.", iso_valid:"Valid from 06 October 2026 until 06 October 2029, subject to satisfactory surveillance audits", iso_scope:"Preparation and serving of ready-to-eat, fully cooked poultry, lamb, and beef items such as burger, kebab, steak, shawarma, fish, rice, Arabian foods, appetizers, and fresh juices.", iso_cat:"Food Category E — Catering / food service", iso_badge:"ISO 22000:2018"
+  iso_h:"Quality & Food Safety", iso_lead:"The Al-Fanateer branch is certified to ISO 22000:2018", iso_issuer:"Issued by", iso_no_l:"Certificate no.", iso_valid:"Valid from 06 October 2026 until 06 October 2029, subject to satisfactory surveillance audits", iso_scope:"Preparation and serving of ready-to-eat, fully cooked poultry, lamb, and beef items such as burger, kebab, steak, shawarma, fish, rice, Arabian foods, appetizers, and fresh juices.", iso_cat:"Food Category E — Catering / food service", iso_badge:"ISO 22000:2018", iso_photo_alt:"Photo of the ISO 22000 certificate for the Al-Fanateer branch", iso_view:"View certificate", iso_close:"Close"
 },
 ko: {
   book_table:"테이블 예약", brand:"그릴로", nav_home:"홈", nav_rest:"레스토랑", nav_events:"행사·케이터링", nav_butcher:"정육점", nav_contact:"문의", nav_menu:"메뉴",
@@ -124,7 +124,7 @@ ko: {
   bu_event:"행사에 쓸 양이 필요하신가요? 여기서 주문하시면 그릴로 이벤트에서 조리해 드립니다.", bu_event_btn:"이벤트 보기",
   dl_h:"배달 주문", gal_h:"갤러리", gal_note:"지점, 음식, 행사 사진은 준비되는 대로 추가됩니다.", photo:"사진",
   foot_tag:"1995년부터 이어온 아랍식 그릴과 다양한 현지 요리.", contact_h:"문의하기", legal_h:"사업자 정보", cr:"상업등록번호", vat:"부가세 번호", vat_foot:"가격에는 부가세가 포함되어 있습니다.", draft:"초안 미리보기", lang_label:"언어",
-  iso_h:"품질 및 식품 안전", iso_lead:"알파나티르 지점은 ISO 22000:2018 인증을 받았습니다", iso_issuer:"발급 기관:", iso_no_l:"인증서 번호", iso_valid:"2026년 10월 6일부터 2029년 10월 6일까지 유효하며, 만족스러운 사후 심사를 조건으로 합니다", iso_scope:"바로 먹을 수 있도록 완전히 조리된 가금류, 양고기, 소고기 메뉴(버거, 케밥, 스테이크, 샤와르마, 생선, 쌀요리, 아랍 음식, 전채, 생과일 주스)의 조리 및 제공.", iso_cat:"식품 범주 E — 케이터링 / 외식 서비스", iso_badge:"ISO 22000:2018"
+  iso_h:"품질 및 식품 안전", iso_lead:"알파나티르 지점은 ISO 22000:2018 인증을 받았습니다", iso_issuer:"발급 기관:", iso_no_l:"인증서 번호", iso_valid:"2026년 10월 6일부터 2029년 10월 6일까지 유효하며, 만족스러운 사후 심사를 조건으로 합니다", iso_scope:"바로 먹을 수 있도록 완전히 조리된 가금류, 양고기, 소고기 메뉴(버거, 케밥, 스테이크, 샤와르마, 생선, 쌀요리, 아랍 음식, 전채, 생과일 주스)의 조리 및 제공.", iso_cat:"식품 범주 E — 케이터링 / 외식 서비스", iso_badge:"ISO 22000:2018", iso_photo_alt:"알파나티르 지점의 ISO 22000 인증서 사진", iso_view:"인증서 보기", iso_close:"닫기"
 },
 ja: {
   book_table:"テーブルを予約", brand:"グリロ", nav_home:"ホーム", nav_rest:"レストラン", nav_events:"イベント", nav_butcher:"精肉店", nav_contact:"お問い合わせ", nav_menu:"メニュー",
@@ -160,7 +160,7 @@ ja: {
   bu_event:"行事用の羊が必要ですか？ こちらでご注文いただければ、グリロ・イベントで調理します。", bu_event_btn:"イベントを見る",
   dl_h:"デリバリー注文", gal_h:"ギャラリー", gal_note:"店舗・料理・イベントの写真は準備でき次第追加します。", photo:"写真",
   foot_tag:"1995年から続くアラブ式グリルと多彩な郷土料理。", contact_h:"お問い合わせ", legal_h:"法的情報", cr:"商業登記番号", vat:"VAT番号", vat_foot:"価格は付加価値税込みです。", draft:"ドラフト版プレビュー", lang_label:"言語",
-  iso_h:"品質と食品安全", iso_lead:"ファナティール店舗は ISO 22000:2018 の認証を取得しています", iso_issuer:"発行：", iso_no_l:"認証番号", iso_valid:"2026年10月6日から2029年10月6日まで有効（継続的なサーベイランス審査の合格が条件）", iso_scope:"すぐ食べられるよう完全に調理した家禽・羊肉・牛肉料理（バーガー、ケバブ、ステーキ、シャワルマ、魚、米飯、アラビア料理、前菜、フレッシュジュース）の調理と提供。", iso_cat:"食品カテゴリー E — ケータリング / フードサービス", iso_badge:"ISO 22000:2018"
+  iso_h:"品質と食品安全", iso_lead:"ファナティール店舗は ISO 22000:2018 の認証を取得しています", iso_issuer:"発行：", iso_no_l:"認証番号", iso_valid:"2026年10月6日から2029年10月6日まで有効（継続的なサーベイランス審査の合格が条件）", iso_scope:"すぐ食べられるよう完全に調理した家禽・羊肉・牛肉料理（バーガー、ケバブ、ステーキ、シャワルマ、魚、米飯、アラビア料理、前菜、フレッシュジュース）の調理と提供。", iso_cat:"食品カテゴリー E — ケータリング / フードサービス", iso_badge:"ISO 22000:2018", iso_photo_alt:"ファナティール店舗の ISO 22000 認定証の写真", iso_view:"認定証を見る", iso_close:"閉じる"
 },
 zh: {
   book_table:"预订餐位", brand:"格里洛", nav_home:"首页", nav_rest:"餐厅", nav_events:"宴会活动", nav_butcher:"肉铺", nav_contact:"联系我们", nav_menu:"菜单",
@@ -196,7 +196,7 @@ zh: {
   bu_event:"庆典需要整羊？在这里下单，我们在格里洛宴会为您烹制。", bu_event_btn:"查看宴会活动",
   dl_h:"外卖点餐", gal_h:"图片展示", gal_note:"分店、菜品和活动的照片将在备齐后添加。", photo:"照片",
   foot_tag:"自1995年起，经营阿拉伯烧烤与多样地方美食。", contact_h:"联系我们", legal_h:"法定信息", cr:"商业登记号", vat:"增值税号", vat_foot:"价格含增值税。", draft:"草稿预览", lang_label:"语言",
-  iso_h:"质量与食品安全", iso_lead:"法纳提尔分店已获得 ISO 22000:2018 认证", iso_issuer:"颁发机构：", iso_no_l:"证书编号", iso_valid:"有效期自 2026年10月6日至 2029年10月6日，以监督审核合格为条件", iso_scope:"制备并提供即食、完全熟制的禽肉、羊肉和牛肉菜品，如汉堡、烤肉串、牛排、沙威玛、鱼类、米饭、阿拉伯菜、开胃菜和鲜榨果汁。", iso_cat:"食品类别 E — 餐饮服务", iso_badge:"ISO 22000:2018"
+  iso_h:"质量与食品安全", iso_lead:"法纳提尔分店已获得 ISO 22000:2018 认证", iso_issuer:"颁发机构：", iso_no_l:"证书编号", iso_valid:"有效期自 2026年10月6日至 2029年10月6日，以监督审核合格为条件", iso_scope:"制备并提供即食、完全熟制的禽肉、羊肉和牛肉菜品，如汉堡、烤肉串、牛排、沙威玛、鱼类、米饭、阿拉伯菜、开胃菜和鲜榨果汁。", iso_cat:"食品类别 E — 餐饮服务", iso_badge:"ISO 22000:2018", iso_photo_alt:"法纳提尔分店的 ISO 22000 证书照片", iso_view:"查看证书", iso_close:"关闭"
 },
 ur: {
   book_table:"ٹیبل بُک کریں", brand:"گریلو", nav_home:"ہوم", nav_rest:"ریسٹورنٹس", nav_events:"تقریبات", nav_butcher:"قصائی", nav_contact:"رابطہ", nav_menu:"مینو",
@@ -232,7 +232,7 @@ ur: {
   bu_event:"تقریب کے لیے پورا جانور چاہیے؟ یہاں سے آرڈر کریں، ہم اسے گریلو ایونٹس میں پکائیں گے۔", bu_event_btn:"تقریبات دیکھیں",
   dl_h:"ڈیلیوری آرڈر", gal_h:"تصاویر", gal_note:"برانچوں، کھانوں اور تقریبات کی تصاویر دستیاب ہوتے ہی یہاں شامل کی جائیں گی۔", photo:"تصویر",
   foot_tag:"1995 سے عربی گرِل اور متنوع مقامی کھانے۔", contact_h:"ہم سے رابطہ کریں", legal_h:"قانونی معلومات", cr:"کمرشل رجسٹریشن", vat:"ویٹ نمبر", vat_foot:"قیمتیں ویٹ سمیت ہیں۔", draft:"ابتدائی پیش نظارہ", lang_label:"زبان",
-  iso_h:"معیار اور غذائی حفاظت", iso_lead:"الفناتیر برانچ ISO 22000:2018 سے تصدیق شدہ ہے", iso_issuer:"جاری کردہ:", iso_no_l:"سرٹیفکیٹ نمبر", iso_valid:"6 اکتوبر 2026 سے 6 اکتوبر 2029 تک مؤثر، بشرطیکہ نگرانی کے آڈٹ اطمینان بخش رہیں", iso_scope:"تیار کھانے کی تیاری اور پیشکش جو مکمل طور پر پکا ہوا ہو: پولٹری، بھیڑ کا گوشت، اور گائے کے گوشت کی اشیاء جیسے برگر، کباب، اسٹیک، شاورما، مچھلی، چاول، عربی کھانے، اسٹارٹرز، اور تازہ جوس.", iso_cat:"غذا کی کیٹیگری E — کیٹرنگ / فوڈ سروس", iso_badge:"ISO 22000:2018"
+  iso_h:"معیار اور غذائی حفاظت", iso_lead:"الفناتیر برانچ ISO 22000:2018 سے تصدیق شدہ ہے", iso_issuer:"جاری کردہ:", iso_no_l:"سرٹیفکیٹ نمبر", iso_valid:"6 اکتوبر 2026 سے 6 اکتوبر 2029 تک مؤثر، بشرطیکہ نگرانی کے آڈٹ اطمینان بخش رہیں", iso_scope:"تیار کھانے کی تیاری اور پیشکش جو مکمل طور پر پکا ہوا ہو: پولٹری، بھیڑ کا گوشت، اور گائے کے گوشت کی اشیاء جیسے برگر، کباب، اسٹیک، شاورما، مچھلی، چاول، عربی کھانے، اسٹارٹرز، اور تازہ جوس.", iso_cat:"غذا کی کیٹیگری E — کیٹرنگ / فوڈ سروس", iso_badge:"ISO 22000:2018", iso_photo_alt:"الفناتیر برانچ کے ISO 22000 سرٹیفکیٹ کی تصویر", iso_view:"سرٹیفکیٹ دیکھیں", iso_close:"بند کریں"
 },
 hi: {
   book_table:"टेबल बुक करें", brand:"ग्रिलो", nav_home:"होम", nav_rest:"रेस्टोरेंट", nav_events:"आयोजन", nav_butcher:"मीट शॉप", nav_contact:"संपर्क", nav_menu:"मेन्यू",
@@ -268,7 +268,7 @@ hi: {
   bu_event:"समारोह के लिए पूरी भेड़ चाहिए? यहाँ से ऑर्डर करें, हम इसे ग्रिलो इवेंट्स में पकाएँगे।", bu_event_btn:"आयोजन देखें",
   dl_h:"डिलीवरी ऑर्डर", gal_h:"गैलरी", gal_note:"शाखाओं, व्यंजनों और आयोजनों की तस्वीरें उपलब्ध होते ही यहाँ जोड़ी जाएँगी।", photo:"फ़ोटो",
   foot_tag:"1995 से अरबी ग्रिल और विविध स्थानीय व्यंजन।", contact_h:"संपर्क करें", legal_h:"कानूनी जानकारी", cr:"वाणिज्यिक पंजीकरण", vat:"वैट नंबर", vat_foot:"कीमतों में वैट शामिल है।", draft:"ड्राफ़्ट प्रीव्यू", lang_label:"भाषा",
-  iso_h:"गुणवत्ता और खाद्य सुरक्षा", iso_lead:"अल-फ़नातीर शाखा ISO 22000:2018 प्रमाणित है", iso_issuer:"जारीकर्ता:", iso_no_l:"प्रमाणपत्र संख्या", iso_valid:"6 अक्टूबर 2026 से 6 अक्टूबर 2029 तक मान्य, संतोषजनक निगरानी ऑडिट के अधीन", iso_scope:"तैयार-से-खाने योग्य, पूरी तरह पके मुर्गी, मेमने और गोमांस व्यंजनों जैसे बर्गर, कबाब, स्टेक, शावर्मा, मछली, चावल, अरबी भोजन, स्टार्टर और ताज़ा जूस का तैयारी और परोसना।", iso_cat:"खाद्य श्रेणी E — कैटरिंग / खाद्य सेवा", iso_badge:"ISO 22000:2018"
+  iso_h:"गुणवत्ता और खाद्य सुरक्षा", iso_lead:"अल-फ़नातीर शाखा ISO 22000:2018 प्रमाणित है", iso_issuer:"जारीकर्ता:", iso_no_l:"प्रमाणपत्र संख्या", iso_valid:"6 अक्टूबर 2026 से 6 अक्टूबर 2029 तक मान्य, संतोषजनक निगरानी ऑडिट के अधीन", iso_scope:"तैयार-से-खाने योग्य, पूरी तरह पके मुर्गी, मेमने और गोमांस व्यंजनों जैसे बर्गर, कबाब, स्टेक, शावर्मा, मछली, चावल, अरबी भोजन, स्टार्टर और ताज़ा जूस का तैयारी और परोसना।", iso_cat:"खाद्य श्रेणी E — कैटरिंग / खाद्य सेवा", iso_badge:"ISO 22000:2018", iso_photo_alt:"अल-फ़नातीर शाखा के ISO 22000 प्रमाणपत्र की तस्वीर", iso_view:"प्रमाणपत्र देखें", iso_close:"बंद करें"
 },
 fil: {
   book_table:"Mag-book ng mesa", brand:"Grillo", nav_home:"Home", nav_rest:"Mga Restaurant", nav_events:"Events", nav_butcher:"Butcher", nav_contact:"Makipag-ugnayan", nav_menu:"Menu",
@@ -304,7 +304,7 @@ fil: {
   bu_event:"Kailangan ng tupa para sa okasyon? Umorder dito at lulutuin namin sa Grillo Events.", bu_event_btn:"Tingnan ang Events",
   dl_h:"Umorder ng delivery", gal_h:"Gallery", gal_note:"Idadagdag dito ang mga larawan ng branch, pagkain at events kapag handa na.", photo:"Larawan",
   foot_tag:"Mga lutong Arabo at iba't ibang lokal na putahe, mula pa noong 1995.", contact_h:"Makipag-ugnayan", legal_h:"Legal na detalye", cr:"Commercial Reg.", vat:"VAT No.", vat_foot:"Kasama na ang VAT sa mga presyo.", draft:"Draft na preview", lang_label:"Wika",
-  iso_h:"Kalidad at Kaligtasan ng Pagkain", iso_lead:"Ang branch ng Al-Fanateer ay certified sa ISO 22000:2018", iso_issuer:"Inisyu ng", iso_no_l:"Numero ng sertipiko", iso_valid:"Valid mula 06 October 2026 hanggang 06 October 2029, subject sa satisfactory surveillance audits", iso_scope:"Paghahanda at pagsisilbi ng ready-to-eat, fully cooked na manok, karnero, at karne ng baka gaya ng burger, kebab, steak, shawarma, isda, kanin, Arabian foods, appetizers, at fresh juices.", iso_cat:"Food Category E — Catering / food service", iso_badge:"ISO 22000:2018"
+  iso_h:"Kalidad at Kaligtasan ng Pagkain", iso_lead:"Ang branch ng Al-Fanateer ay certified sa ISO 22000:2018", iso_issuer:"Inisyu ng", iso_no_l:"Numero ng sertipiko", iso_valid:"Valid mula 06 October 2026 hanggang 06 October 2029, subject sa satisfactory surveillance audits", iso_scope:"Paghahanda at pagsisilbi ng ready-to-eat, fully cooked na manok, karnero, at karne ng baka gaya ng burger, kebab, steak, shawarma, isda, kanin, Arabian foods, appetizers, at fresh juices.", iso_cat:"Food Category E — Catering / food service", iso_badge:"ISO 22000:2018", iso_photo_alt:"Larawan ng sertipiko ng ISO 22000 para sa branch ng Al-Fanateer", iso_view:"Tingnan ang sertipiko", iso_close:"Isara"
 },
 bn: {
   book_table:"টেবিল বুক করুন", brand:"গ্রিলো", nav_home:"হোম", nav_rest:"রেস্টুরেন্ট", nav_events:"ইভেন্ট", nav_butcher:"মাংসের দোকান", nav_contact:"যোগাযোগ", nav_menu:"মেনু",
@@ -340,7 +340,7 @@ bn: {
   bu_event:"অনুষ্ঠানের জন্য আস্ত ভেড়া দরকার? এখানে অর্ডার করুন, আমরা গ্রিলো ইভেন্টসে রান্না করে দেব।", bu_event_btn:"ইভেন্ট দেখুন",
   dl_h:"ডেলিভারি অর্ডার", gal_h:"গ্যালারি", gal_note:"শাখা, খাবার ও অনুষ্ঠানের ছবি তৈরি হলে এখানে যোগ করা হবে।", photo:"ছবি",
   foot_tag:"১৯৯৫ সাল থেকে আরবি গ্রিল ও নানা স্থানীয় খাবার।", contact_h:"যোগাযোগ করুন", legal_h:"আইনি তথ্য", cr:"বাণিজ্যিক নিবন্ধন", vat:"ভ্যাট নম্বর", vat_foot:"দামে ভ্যাট অন্তর্ভুক্ত।", draft:"খসড়া প্রিভিউ", lang_label:"ভাষা",
-  iso_h:"মান ও খাদ্য নিরাপত্তা", iso_lead:"আল-ফানাতির শাখা ISO 22000:2018 প্রত্যয়িত", iso_issuer:"প্রদানকারী:", iso_no_l:"সনদ নম্বর", iso_valid:"6 অক্টোবর 2026 থেকে 6 অক্টোবর 2029 পর্যন্ত বৈধ, সন্তোষজনক নজরদারি অডিট সাপেক্ষে", iso_scope:"খাওয়ার জন্য প্রস্তুত, সম্পূর্ণ রান্না করা মুরগি, ভেড়ার মাংস ও গরুর মাংসের আইটেম যেমন বার্গার, কাবাব, স্টেক, শাওয়ারমা, মাছ, ভাত, আরবীয় খাবার, স্টার্টার এবং তাজা জুস তৈরি ও পরিবেশন।", iso_cat:"খাদ্য শ্রেণি E — ক্যাটারিং / খাদ্য পরিষেবা", iso_badge:"ISO 22000:2018"
+  iso_h:"মান ও খাদ্য নিরাপত্তা", iso_lead:"আল-ফানাতির শাখা ISO 22000:2018 প্রত্যয়িত", iso_issuer:"প্রদানকারী:", iso_no_l:"সনদ নম্বর", iso_valid:"6 অক্টোবর 2026 থেকে 6 অক্টোবর 2029 পর্যন্ত বৈধ, সন্তোষজনক নজরদারি অডিট সাপেক্ষে", iso_scope:"খাওয়ার জন্য প্রস্তুত, সম্পূর্ণ রান্না করা মুরগি, ভেড়ার মাংস ও গরুর মাংসের আইটেম যেমন বার্গার, কাবাব, স্টেক, শাওয়ারমা, মাছ, ভাত, আরবীয় খাবার, স্টার্টার এবং তাজা জুস তৈরি ও পরিবেশন।", iso_cat:"খাদ্য শ্রেণি E — ক্যাটারিং / খাদ্য পরিষেবা", iso_badge:"ISO 22000:2018", iso_photo_alt:"আল-ফানাতির শাখার ISO 22000 সনদের ছবি", iso_view:"সনদ দেখুন", iso_close:"বন্ধ করুন"
 },
 ml: {
   book_table:"ടേബിൾ ബുക്ക് ചെയ്യുക", brand:"ഗ്രില്ലോ", nav_home:"ഹോം", nav_rest:"റെസ്റ്റോറന്റുകൾ", nav_events:"ഇവന്റുകൾ", nav_butcher:"ഇറച്ചിക്കട", nav_contact:"ബന്ധപ്പെടുക", nav_menu:"മെനു",
@@ -376,7 +376,7 @@ ml: {
   bu_event:"ചടങ്ങിന് മുഴുവൻ ആട് വേണോ? ഇവിടെ ഓർഡർ ചെയ്യൂ, ഗ്രില്ലോ ഇവന്റ്സിൽ ഞങ്ങൾ പാകം ചെയ്തു തരാം.", bu_event_btn:"ഇവന്റുകൾ കാണുക",
   dl_h:"ഡെലിവറി ഓർഡർ", gal_h:"ഗാലറി", gal_note:"ശാഖകൾ, വിഭവങ്ങൾ, ചടങ്ങുകൾ എന്നിവയുടെ ഫോട്ടോകൾ ലഭ്യമാകുന്നതനുസരിച്ച് ഇവിടെ ചേർക്കും.", photo:"ഫോട്ടോ",
   foot_tag:"1995 മുതൽ അറബിക് ഗ്രില്ലും വൈവിധ്യമാർന്ന നാടൻ വിഭവങ്ങളും.", contact_h:"ബന്ധപ്പെടുക", legal_h:"നിയമപരമായ വിവരങ്ങൾ", cr:"കൊമേഴ്സ്യൽ രജിസ്ട്രേഷൻ", vat:"വാറ്റ് നമ്പർ", vat_foot:"വിലകളിൽ വാറ്റ് ഉൾപ്പെടുന്നു.", draft:"ഡ്രാഫ്റ്റ് പ്രിവ്യൂ", lang_label:"ഭാഷ",
-  iso_h:"ഗുണനിലവാരവും ഭക്ഷ്യസുരക്ഷയും", iso_lead:"അൽ-ഫനാതീർ ശാഖയ്ക്ക് ISO 22000:2018 സർട്ടിഫിക്കറ്റ് ഉണ്ട്", iso_issuer:"നൽകിയത്:", iso_no_l:"സർട്ടിഫിക്കറ്റ് നമ്പർ", iso_valid:"2026 ഒക്ടോബർ 6 മുതൽ 2029 ഒക്ടോബർ 6 വരെ സാധുവാണ്, തൃപ്തികരമായ നിരീക്ഷണ ഓഡിറ്റുകൾക്ക് വിധേയമായി", iso_scope:"തയ്യാറായി കഴിക്കാവുന്ന, പൂർണ്ണമായും വേവിച്ച പൗൾട്രി, ആട്ടിറച്ചി, ഗോമാംസ ഇനങ്ങൾ — ബർഗർ, കബാബ്, സ്റ്റീക്ക്, ഷവർമ, മത്സ്യം, അരി, അറബ് ഭക്ഷണം, സ്റ്റാർട്ടേഴ്‌സ്, പുതിയ ജ്യൂസുകൾ — തയ്യാറാക്കലും വിളമ്പലും.", iso_cat:"ഭക്ഷ്യ വിഭാഗം E — കാറ്ററിങ് / ഫുഡ് സർവീസ്", iso_badge:"ISO 22000:2018"
+  iso_h:"ഗുണനിലവാരവും ഭക്ഷ്യസുരക്ഷയും", iso_lead:"അൽ-ഫനാതീർ ശാഖയ്ക്ക് ISO 22000:2018 സർട്ടിഫിക്കറ്റ് ഉണ്ട്", iso_issuer:"നൽകിയത്:", iso_no_l:"സർട്ടിഫിക്കറ്റ് നമ്പർ", iso_valid:"2026 ഒക്ടോബർ 6 മുതൽ 2029 ഒക്ടോബർ 6 വരെ സാധുവാണ്, തൃപ്തികരമായ നിരീക്ഷണ ഓഡിറ്റുകൾക്ക് വിധേയമായി", iso_scope:"തയ്യാറായി കഴിക്കാവുന്ന, പൂർണ്ണമായും വേവിച്ച പൗൾട്രി, ആട്ടിറച്ചി, ഗോമാംസ ഇനങ്ങൾ — ബർഗർ, കബാബ്, സ്റ്റീക്ക്, ഷവർമ, മത്സ്യം, അരി, അറബ് ഭക്ഷണം, സ്റ്റാർട്ടേഴ്‌സ്, പുതിയ ജ്യൂസുകൾ — തയ്യാറാക്കലും വിളമ്പലും.", iso_cat:"ഭക്ഷ്യ വിഭാഗം E — കാറ്ററിങ് / ഫുഡ് സർവീസ്", iso_badge:"ISO 22000:2018", iso_photo_alt:"അൽ-ഫനാതീർ ശാഖയുടെ ISO 22000 സർട്ടിഫിക്കറ്റിന്റെ ഫോട്ടോ", iso_view:"സർട്ടിഫിക്കറ്റ് കാണുക", iso_close:"അടയ്ക്കുക"
 }
   }
 };

@@ -172,7 +172,7 @@ footer .flogo{width:110px;background:#fff;border-radius:14px;padding:6px}footer 
 @media(min-width:800px){#menuTabsFull.tabs{flex-wrap:wrap;overflow:visible;padding-bottom:8px}}
 
 
-/* ISO 22000 quality section — text/CSS badge only, no SGS/UKAS/IAF logos */
+/* ISO 22000 quality section — text/CSS chip + certificate photo (no separate SGS/UKAS/IAF logo files) */
 .sec.iso-sec{max-width:none;background:linear-gradient(160deg,#eef4ef 0%,#f6f4ec 100%)}
 .sec.iso-sec>*{max-width:var(--maxw);margin-inline:auto}
 .iso-panel{display:grid;gap:20px;align-items:center;background:#fff;border-radius:var(--radius);padding:22px 20px;border:1px solid var(--c-line);border-top:5px solid var(--c-gold);box-shadow:0 4px 18px #0001}
@@ -190,3 +190,15 @@ html[dir=rtl] .iso-chip{padding:3px 4px 3px 12px}
 .iso-chip .iso-dot{width:26px;height:26px;border-radius:50%;background:var(--c-green);color:var(--c-gold-l);display:grid;place-items:center;font-size:.55rem;font-weight:900;letter-spacing:-.02em;flex:none}
 .iso-foot{margin-top:10px}
 .iso-foot .iso-chip{box-shadow:none}
+
+.iso-photo-wrap{margin:0 auto;display:grid;gap:8px;justify-items:center;width:min(260px,78%)}
+@media(min-width:800px){.iso-photo-wrap{margin:0;width:260px}}
+.iso-photo{display:block;padding:0;border:3px solid var(--c-gold);border-radius:12px;background:#fff;cursor:zoom-in;overflow:hidden;width:100%;box-shadow:0 4px 18px #0002;line-height:0}
+.iso-photo img{width:100%;height:auto;display:block}
+.iso-photo-cap{margin:0;font-size:.85rem;font-weight:700;color:var(--c-green-d);text-align:center}
+.iso-lb{position:fixed;inset:0;z-index:80;background:#1f2a22f2;display:grid;place-items:center;padding:56px 12px 20px;cursor:zoom-out}
+.iso-lb[hidden]{display:none}
+.iso-lb img{max-width:min(1200px,100%);max-height:calc(100vh - 80px);width:auto;height:auto;object-fit:contain;border-radius:8px;box-shadow:0 10px 40px #0007;background:#fff;cursor:default}
+.iso-lb-close{position:fixed;top:10px;inset-inline-end:10px;width:44px;height:44px;border:0;border-radius:50%;background:var(--c-gold);color:#fff;font:800 1.6rem/1 var(--font-head);cursor:pointer;z-index:81;box-shadow:0 4px 14px #0005}
+.iso-lb-close:focus{outline:3px solid #fff;outline-offset:2px}
+body.iso-lb-open{overflow:hidden}
