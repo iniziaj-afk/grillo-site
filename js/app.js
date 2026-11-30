@@ -224,7 +224,7 @@
     $("#app").innerHTML = `
     <section class="hero sub"><div class="hero-in"><h1>${tt("ev_h")}</h1><p class="lead">${tt("ev_lead")}</p>
       <div class="cta"><a class="btn btn-gold" href="#book">${tt("form_h")}</a><a class="btn btn-o" href="${tel(E.phone)}">${tt("call")}</a></div>
-      <div class="hero-photo"><img src="assets/photos/events/sign.webp" alt="Grillo Events" width="1000" height="450"></div></div></section>
+      <div class="hero-photo"><picture><source media="(min-width:800px)" srcset="assets/photos/events/hero.webp" width="2000" height="1180"><img src="assets/photos/events/hero-mobile.webp" alt="Grillo Events" width="1080" height="1350"></picture></div></div></section>
     ${sec("services", "", `<ul class="chips">${tt("ev_services").map(s => `<li>${esc(s)}</li>`).join("")}</ul><h2>${tt("ev_tag")}</h2><p class="note">${tt("ev_tag_d")}</p>
       <div class="offers">${D.offers.filter(o => o.group === "events").map(offerCard).join("")}</div>`)}
     ${sec("book", "alt", `<div class="ev-grid"><form id="evForm" class="form" novalidate><h3>${tt("form_h")}</h3>
