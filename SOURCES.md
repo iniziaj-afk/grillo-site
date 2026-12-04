@@ -87,7 +87,7 @@ Verified from the official Google Maps listing on 30 Nov 2026 (https://maps.app.
 - Address: الصناعية (Al Sinaiyah), Al Jubail 35811, Saudi Arabia
 - Plus code: 4HP9+5X
 - Coordinates: 27.1353966, 49.5698966 (from the resolved Maps place URL)
-- Booking WhatsApp on the website: 966581048070 (Ahmed). The listing also shows +966 53 180 0706; that number is not used on the site.
+- Boat-trip booking WhatsApp: 966531800706 (053 180 0706), confirmed by Ahmed on 1 Dec 2026 from his contact card «حفلات جريللو / قسم الفعاليات (جريللو)». Used only for the homepage boat-trip button («احجز رحلة عبر واتساب»). The general site WhatsApp (floating button, branch inquiry buttons, events quote form) stays 966581048070. Landline 013 347 6777 and the Servmeo table-booking widget are unchanged. The Google listing also shows this 053 number.
 - Hours, package prices, and capacity are **not** published (not independently confirmed as current for the site).
 
 ### Photos
@@ -114,3 +114,9 @@ Design source (not in the repo): `/workspace/grillo-events-hero/make_hero.py` (a
 | `assets/photos/events/hero-mobile.webp` (1080×1350) | Events page hero on small screens |
 
 Artwork: official Grillo G mark (green ring + gold grill bars) from `grillo-ads/brand/logo.png`; bilingual Events lockup and service line (تنظيم حفلات · بوفيه · ذبائح · ضيافة) set in Cairo and Noto Kufi Arabic; brand gold #A58D43 and green #4C7356 on a deep-green gradient with a subtle grill-bar + star pattern; gold-framed banquet photo from `grillo-ads/events/thabayeh_photo.jpg` (the same real Events table already used for the homepage events card and the طبخ الذبيحة offer). No prices or phone numbers are baked into the image. The homepage events category card (`assets/hero/card-events.webp`) was already that banquet photo, not the sign, and was left unchanged.
+
+
+## Booking contacts (1 Dec 2026)
+Ahmed confirmed 053 180 0706 (`966531800706`, contact card «حفلات جريللو / قسم الفعاليات (جريللو)») is the official WhatsApp for boat-trip bookings. On the site it is stored as `brand.whatsappBooking` and is used only for the homepage `#boats` button «احجز رحلة عبر واتساب».
+
+There is no separate restaurant-reservation WhatsApp or phone on the site. Table booking at Al-Fanateer is the Servmeo widget («احجز طاولة», https://widget.servmeco.com/?oid=1276). Al-Firdous has no `bookUrl`. Branch WhatsApp buttons (home, restaurants, butcher, menu) remain inquiry messages («أرغب بالاستفسار») on `brand.whatsapp` 966581048070, as do the floating button and the events quote form. Branch, footer, and events call links stay on landline 013 347 6777. Numbers 920003069 and 0500884393 are not published.
