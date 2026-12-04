@@ -15,7 +15,7 @@
   const nm2 = o => (isAr() ? o.en : o.ar);                      // secondary name
   const pn = n => Number(n).toLocaleString("en-US");
   const tel = p => "tel:" + p;
-  const waLink = text => B.whatsapp ? `https://wa.me/${B.whatsapp}${text ? "?text=" + encodeURIComponent(text) : ""}` : (text ? `https://wa.me/?text=${encodeURIComponent(text)}` : "");
+  const waLink = (text, num) => { const n = num || B.whatsapp; return n ? `https://wa.me/${n}${text ? "?text=" + encodeURIComponent(text) : ""}` : (text ? `https://wa.me/?text=${encodeURIComponent(text)}` : ""); };
   const price = v => v == null ? `<span class="tbd">${tt("tbd")}</span>` : `<span class="price">${pn(v)} <small>${tt("sar")}</small></span>`;
   const hoursTxt = h => `${tt("daily")} <span class="ltr">${h.open} – ${h.close}</span>`;
   const phoneLink = (p, d) => `<a href="${tel(p)}" class="ltr">${d}</a>`;
@@ -169,7 +169,8 @@
     const photos = H.photos || [];
     const hero = photos[0];
     const rest = photos.slice(1);
-    const wa = waLink(tt("boats_wa_msg"));
+    const bookWa = B.whatsappBooking;
+    const wa = waLink(tt("boats_wa_msg"), bookWa);
     const heroImg = hero
       ? `<figure class="boats-hero"><img src="${esc(hero.src)}" alt="${esc(tt(hero.altKey))}" width="${hero.w}" height="${hero.h}" loading="lazy"></figure>`
       : `<div class="boats-ph" role="img" aria-label="${esc(tt("boats_h"))}"></div>`;
@@ -186,7 +187,7 @@
         <p class="boats-addr">📍 ${esc(nm(H.address))}${H.plusCode ? ` · <span class="ltr">${esc(H.plusCode)}</span>` : ""}</p>
         <div class="row boats-cta">
           <a class="btn btn-g" href="${esc(H.maps)}" target="_blank" rel="noopener">${esc(tt("map"))}</a>
-          <a class="btn btn-wa"${B.whatsapp ? ` href="${wa}" target="_blank" rel="noopener"` : ` aria-disabled="true" href="#"`}>${WA_ICON}<span>${esc(tt("boats_book"))}</span></a>
+          <a class="btn btn-wa"${bookWa ? ` href="${wa}" target="_blank" rel="noopener"` : ` aria-disabled="true" href="#"`}>${WA_ICON}<span>${esc(tt("boats_book"))}</span></a>
         </div>
       </div>
       <div class="boats-media">${heroImg}${thumbs}</div>
