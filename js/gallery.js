@@ -121,6 +121,16 @@ window.GALLERY = {
  ],
  "food": [
   {
+   "src": "assets/photos/gallery/food/00a-seafood-soup.webp",
+   "poster": true,
+   "w": 1080,
+   "h": 1350,
+   "alt": {
+    "ar": "شوربة بحرية — جريللو",
+    "en": "Seafood Soup — Grillo"
+   }
+  },
+  {
    "src": "assets/photos/gallery/food/00-mansaf.webp"
   },
   {

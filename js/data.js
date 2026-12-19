@@ -532,6 +532,14 @@ window.GRILLO = {
  },
  "offers": [
   {
+   "id": "seafood_soup",
+   "photo": "assets/photos/offers/seafood-soup.webp",
+   "tKey": "seafood_soup",
+   "group": "restaurants",
+   "branches": ["fanateer", "firdous"],
+   "portrait": true
+  },
+  {
    "id": "mansaf",
    "price": 69,
    "photo": "assets/photos/offers/mansaf.webp",

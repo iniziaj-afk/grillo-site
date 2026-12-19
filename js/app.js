@@ -103,9 +103,12 @@
   function offerCard(o) {
     const k = o.tKey; const isEv = o.group === "events";
     const cta = isEv ? `<a class="btn btn-g" href="events.html#book">${tt("ask_quote")}</a>` : `<a class="btn btn-g" href="${B.orderOnline}" target="_blank" rel="noopener">${tt("order_online")}</a>`;
-    return `<article class="offer ${o.featured ? "featured" : ""}"><img src="${o.photo}" alt="${esc(tt(k + "_t"))}" loading="lazy" width="1000" height="625"><div class="offer-in">
+    const hasPrice = typeof o.price === "number" && isFinite(o.price);
+    const priceHTML = hasPrice ? `<div class="p">${pn(o.price)} <small>${tt("sar")}</small></div>` : "";
+    const imgDims = o.portrait ? `width="1080" height="1350"` : `width="1000" height="625"`;
+    return `<article class="offer ${o.featured ? "featured" : ""}${o.portrait ? " poster" : ""}"><img src="${o.photo}" alt="${esc(tt(k + "_t"))}" loading="lazy" ${imgDims}><div class="offer-in">
       <span class="badge ${isEv ? "e" : "g"}">${tt(isEv ? "t_events" : "t_restaurant")}</span><h3>${tt(k + "_t")}</h3><p class="note" style="margin:0">${tt(k + "_d")}</p>
-      <div class="p">${pn(o.price)} <small>${tt("sar")}</small></div>${cta}</div></article>`;
+      ${priceHTML}${cta}</div></article>`;
   }
   function deliveryBtns() {
     return D.delivery.map(d => {
@@ -125,7 +128,7 @@
     return groups.map(g => {
       const imgs = G[g] || []; const b = D.branches.find(x => x.id === g);
       const label = b ? nm(b.name) : (g === "events" ? tt("cat_ev") : g === "food" ? tt("cat_rest") : g === "offers" ? tt("offers_h") : tt("cat_bu"));
-      const body = imgs.length ? imgs.map((p, i) => `<img src="${p.src}" alt="${esc(p.alt ? (p.alt[lang] || p.alt.en || p.alt.ar) : label)}" loading="lazy" width="800" height="600">`).join("")
+      const body = imgs.length ? imgs.map((p, i) => `<img src="${p.src}" alt="${esc(p.alt ? (p.alt[lang] || p.alt.en || p.alt.ar) : label)}" loading="lazy"${p.poster ? ` class="poster"` : ""} width="${p.w || 800}" height="${p.h || 600}">`).join("")
         : Array.from({ length: 4 }, (_, i) => `<div class="ph">${tt("photo")} ${i + 1}<br>${tt("tbd")}</div>`).join("");
       return `<div class="gal-group"><h4>${esc(label)}</h4><div class="gallery">${body}</div></div>`;
     }).join("");
