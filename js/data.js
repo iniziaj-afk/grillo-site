@@ -532,11 +532,40 @@ window.GRILLO = {
  },
  "offers": [
   {
+   "id": "stuffed_pigeon",
+   "photo": "assets/photos/offers/stuffed-pigeon.webp",
+   "tKey": "stuffed_pigeon",
+   "group": "restaurants",
+   "portrait": true
+  },
+  {
+   "id": "chicken_handi",
+   "photo": "assets/photos/offers/chicken-handi.webp",
+   "tKey": "chicken_handi",
+   "group": "restaurants",
+   "portrait": true
+  },
+  {
+   "id": "chicken_mulukhiyah",
+   "photo": "assets/photos/offers/chicken-mulukhiyah.webp",
+   "tKey": "chicken_mulukhiyah",
+   "group": "restaurants",
+   "portrait": true
+  },
+  {
    "id": "seafood_soup",
    "photo": "assets/photos/offers/seafood-soup.webp",
    "tKey": "seafood_soup",
    "group": "restaurants",
    "branches": ["fanateer", "firdous"],
+   "portrait": true
+  },
+  {
+   "id": "hyderabadi_biryani",
+   "photo": "assets/photos/offers/hyderabadi-biryani.webp",
+   "tKey": "hyderabadi_biryani",
+   "group": "restaurants",
+   "branch": "fanateer",
    "portrait": true
   },
   {

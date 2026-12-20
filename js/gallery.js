@@ -121,13 +121,53 @@ window.GALLERY = {
  ],
  "food": [
   {
-   "src": "assets/photos/gallery/food/00a-seafood-soup.webp",
+   "src": "assets/photos/gallery/food/00a-stuffed-pigeon.webp",
+   "poster": true,
+   "w": 1080,
+   "h": 1350,
+   "alt": {
+    "ar": "حمام محشي — جريللو",
+    "en": "Stuffed Pigeon — Grillo"
+   }
+  },
+  {
+   "src": "assets/photos/gallery/food/00b-chicken-handi.webp",
+   "poster": true,
+   "w": 1080,
+   "h": 1350,
+   "alt": {
+    "ar": "دجاج هاندي — جريللو",
+    "en": "Chicken Handi — Grillo"
+   }
+  },
+  {
+   "src": "assets/photos/gallery/food/00c-chicken-mulukhiyah.webp",
+   "poster": true,
+   "w": 1080,
+   "h": 1350,
+   "alt": {
+    "ar": "ملوخية بالدجاج — جريللو",
+    "en": "Chicken Mulukhiyah — Grillo"
+   }
+  },
+  {
+   "src": "assets/photos/gallery/food/00d-seafood-soup.webp",
    "poster": true,
    "w": 1080,
    "h": 1350,
    "alt": {
     "ar": "شوربة بحرية — جريللو",
     "en": "Seafood Soup — Grillo"
+   }
+  },
+  {
+   "src": "assets/photos/gallery/food/00e-hyderabadi-biryani.webp",
+   "poster": true,
+   "w": 1080,
+   "h": 1350,
+   "alt": {
+    "ar": "برياني حيدر أباد — جريللو",
+    "en": "Hyderabadi Biryani — Grillo"
    }
   },
   {

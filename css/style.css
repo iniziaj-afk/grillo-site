@@ -130,7 +130,7 @@ input:focus,select:focus{outline:3px solid #a58d4355;border-color:var(--c-green)
 .gal-group{margin-top:14px}.gal-group h4{margin:0 0 8px;color:var(--c-muted)}
 .gallery{align-items:start;display:grid;grid-template-columns:repeat(2,1fr);gap:10px}@media(min-width:800px){.gallery{grid-template-columns:repeat(4,1fr)}}
 .gallery img,.ph{width:100%;aspect-ratio:4/3;height:auto;object-fit:cover;border-radius:14px;align-self:start}
-.gallery img.poster,.gallery img[src*="seafood-soup"]{aspect-ratio:4/5;object-fit:contain;background:#111c15}
+.gallery img.poster,.gallery img[src*="stuffed-pigeon"],.gallery img[src*="chicken-handi"],.gallery img[src*="chicken-mulukhiyah"],.gallery img[src*="seafood-soup"],.gallery img[src*="hyderabadi-biryani"]{aspect-ratio:4/5;object-fit:contain;background:#111c15}
 .ph{background:repeating-linear-gradient(135deg,#ece8d6 0 14px,#e2ddc6 14px 28px);display:grid;place-items:center;color:var(--c-muted);font-weight:700;text-align:center;padding:8px;font-size:.9rem}
 
 /* footer */
