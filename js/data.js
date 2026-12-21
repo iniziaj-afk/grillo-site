@@ -539,13 +539,6 @@ window.GRILLO = {
    "portrait": true
   },
   {
-   "id": "chicken_handi",
-   "photo": "assets/photos/offers/chicken-handi.webp",
-   "tKey": "chicken_handi",
-   "group": "restaurants",
-   "portrait": true
-  },
-  {
    "id": "chicken_mulukhiyah",
    "photo": "assets/photos/offers/chicken-mulukhiyah.webp",
    "tKey": "chicken_mulukhiyah",

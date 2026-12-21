@@ -131,16 +131,6 @@ window.GALLERY = {
    }
   },
   {
-   "src": "assets/photos/gallery/food/00b-chicken-handi.webp",
-   "poster": true,
-   "w": 1080,
-   "h": 1350,
-   "alt": {
-    "ar": "دجاج هاندي — جريللو",
-    "en": "Chicken Handi — Grillo"
-   }
-  },
-  {
    "src": "assets/photos/gallery/food/00c-chicken-mulukhiyah.webp",
    "poster": true,
    "w": 1080,
