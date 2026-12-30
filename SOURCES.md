@@ -120,3 +120,6 @@ Artwork: official Grillo G mark (green ring + gold grill bars) from `grillo-ads/
 Ahmed confirmed 053 180 0706 (`966531800706`, contact card «حفلات جريللو / قسم الفعاليات (جريللو)») is the official WhatsApp for boat-trip bookings. On the site it is stored as `brand.whatsappBooking` and is used only for the homepage `#boats` button «احجز رحلة عبر واتساب».
 
 There is no separate restaurant-reservation WhatsApp or phone on the site. Table booking at Al-Fanateer is the Servmeo widget («احجز طاولة», https://widget.servmeco.com/?oid=1276). Al-Firdous has no `bookUrl`. Branch WhatsApp buttons (home, restaurants, butcher, menu) remain inquiry messages («أرغب بالاستفسار») on `brand.whatsapp` 966581048070, as do the floating button and the events quote form. Branch, footer, and events call links stay on landline 013 347 6777. Numbers 920003069 and 0500884393 are not published.
+
+## Complaints contacts (30 Dec 2026)
+- Complaints & feedback: calls to 013 347 6777 (`+966133476777`); WhatsApp only to 058 104 8070 (`966581048070`). Both given by Ahmed on 30 Dec 2026; shown in the shared footer.
