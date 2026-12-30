@@ -137,6 +137,11 @@ input:focus,select:focus{outline:3px solid #a58d4355;border-color:var(--c-green)
 footer{background:var(--c-green-d);color:#e9f0ea;padding:34px 16px 96px}footer a{color:var(--c-gold-l)}
 .foot-in{max-width:var(--maxw);margin:auto;display:grid;gap:22px}@media(min-width:800px){.foot-in{grid-template-columns:1.2fr 1fr 1fr}}
 footer .flogo{width:110px;background:#fff;border-radius:14px;padding:6px}footer h4{margin:0 0 6px;color:var(--c-gold-l)}footer p{margin:.2em 0}
+.foot-complaints{max-width:var(--maxw);margin:22px auto 0;padding-top:14px;border-top:1px solid var(--c-gold)}
+.foot-complaints-links{display:flex;flex-wrap:wrap;align-items:center;gap:4px 24px}
+.foot-complaints-links a{display:inline-flex;flex-wrap:wrap;align-items:center;gap:6px;min-height:40px;max-width:100%;overflow-wrap:anywhere}
+.foot-complaints-links .wa-ico{width:20px;height:20px;flex:none}
+@media(min-width:800px){.foot-complaints{display:flex;flex-wrap:wrap;align-items:center;gap:8px 32px}.foot-complaints h4{margin:0}}
 .copy{text-align:center;margin-top:24px;opacity:.8;font-size:.85rem}.ph-inline{color:#fff3c0;font-style:italic}
 .float{position:fixed;inset-inline-end:14px;bottom:16px;display:flex;flex-direction:column;gap:10px;z-index:40}
 .fab{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 6px 16px #0004;text-decoration:none;color:#fff;font-size:1.5rem}
