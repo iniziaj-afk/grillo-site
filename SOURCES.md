@@ -87,7 +87,7 @@ Verified from the official Google Maps listing on 30 Nov 2026 (https://maps.app.
 - Address: الصناعية (Al Sinaiyah), Al Jubail 35811, Saudi Arabia
 - Plus code: 4HP9+5X
 - Coordinates: 27.1353966, 49.5698966 (from the resolved Maps place URL)
-- Boat-trip booking WhatsApp: 966531800706 (053 180 0706), confirmed by Ahmed on 1 Dec 2026 from his contact card «حفلات جريللو / قسم الفعاليات (جريللو)». Used only for the homepage boat-trip button («احجز رحلة عبر واتساب»). The general site WhatsApp (floating button, branch inquiry buttons, events quote form) stays 966581048070. Landline 013 347 6777 and the Servmeo table-booking widget are unchanged. The Google listing also shows this 053 number.
+- Boat-trip booking WhatsApp: 966531800706 (053 180 0706), confirmed by Ahmed on 1 Dec 2026 from his contact card «حفلات جريللو / قسم الفعاليات (جريللو)». Originally used only for the homepage boat-trip button («احجز رحلة عبر واتساب»); since 30 Dec 2026 it is also the Grillo Events number (see below). Since 30 Dec 2026, the general site WhatsApp (floating button and branch inquiry buttons) also uses 966531800706 (previously 966581048070, now reserved for complaints WhatsApp). Landline 013 347 6777 and the Servmeo table-booking widget are unchanged. The Google listing also shows this 053 number.
 - Hours, package prices, and capacity are **not** published (not independently confirmed as current for the site).
 
 ### Photos
@@ -117,9 +117,19 @@ Artwork: official Grillo G mark (green ring + gold grill bars) from `grillo-ads/
 
 
 ## Booking contacts (1 Dec 2026)
-Ahmed confirmed 053 180 0706 (`966531800706`, contact card «حفلات جريللو / قسم الفعاليات (جريللو)») is the official WhatsApp for boat-trip bookings. On the site it is stored as `brand.whatsappBooking` and is used only for the homepage `#boats` button «احجز رحلة عبر واتساب».
+Ahmed confirmed 053 180 0706 (`966531800706`, contact card «حفلات جريللو / قسم الفعاليات (جريللو)») is the official WhatsApp for boat-trip bookings. On the site it is stored as `brand.whatsappBooking` and is used for the homepage `#boats` button «احجز رحلة عبر واتساب». As of 30 Dec 2026, Grillo Events contacts, the floating WhatsApp button and all branch WhatsApp buttons also use this number (see below).
 
-There is no separate restaurant-reservation WhatsApp or phone on the site. Table booking at Al-Fanateer is the Servmeo widget («احجز طاولة», https://widget.servmeco.com/?oid=1276). Al-Firdous has no `bookUrl`. Branch WhatsApp buttons (home, restaurants, butcher, menu) remain inquiry messages («أرغب بالاستفسار») on `brand.whatsapp` 966581048070, as do the floating button and the events quote form. Branch, footer, and events call links stay on landline 013 347 6777. Numbers 920003069 and 0500884393 are not published.
+There is no separate restaurant-reservation WhatsApp or phone on the site. Table booking at Al-Fanateer is the Servmeo widget («احجز طاولة», https://widget.servmeco.com/?oid=1276). Al-Firdous has no `bookUrl`. Branch WhatsApp buttons (home, restaurants, butcher, menu) remain inquiry messages («أرغب بالاستفسار») on `brand.whatsapp` 966531800706, as does the floating button (Ahmed's instruction of 30 Dec 2026; previously 966581048070). Branch and footer call links stay on landline 013 347 6777. Numbers 920003069 and 0500884393 are not published.
 
 ## Complaints contacts (30 Dec 2026)
 - Complaints & feedback: calls to 013 347 6777 (`+966133476777`); WhatsApp only to 058 104 8070 (`966581048070`). Both given by Ahmed on 30 Dec 2026; shown in the shared footer.
+
+## Grillo Events contacts (30 Dec 2026)
+- On 30 Dec 2026 Ahmed instructed that events requests go to 053 180 0706 («طلبات المناسبات تروح 0706»). The events request form uses `events.whatsapp` `966531800706`. The events hero call button, events info box and events structured data use `events.phone` `+966531800706` (previously 013 347 6777). Branch phone numbers, the floating call button, the general footer and the complaints footer are unchanged.
+
+## Current contact numbers (30 Dec 2026)
+- On 30 Dec 2026 Ahmed extended his instruction so that the floating WhatsApp button and all branch WhatsApp buttons also go to 053 180 0706. Contact use is now:
+  - `966531800706` (053 180 0706): events requests and events calls, bookings, boat trips, the floating WhatsApp button and all branch WhatsApp buttons.
+  - `966581048070` (058 104 8070): complaints WhatsApp only, in the shared footer. Every other WhatsApp link previously using this number now goes to 966531800706.
+  - 013 347 6777: calls to branches, the floating call button, the general footer and complaint calls.
+  - Restaurant table booking at Al-Fanateer remains the Servmeo widget.

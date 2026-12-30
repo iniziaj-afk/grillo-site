@@ -51,7 +51,7 @@
       <div><img class="flogo" src="assets/img/logo-300.webp" alt="Grillo" width="110" height="88"><p id="footTag"></p><p id="fIso" class="iso-foot"></p></div>
       <div><h4 id="fContactH"></h4><p><a id="fPhone"></a></p>${B.email ? `<p><a class="ltr" href="mailto:${esc(B.email)}">${esc(B.email)}</a></p>` : ""}<p><a href="${B.instagram}" target="_blank" rel="noopener">Instagram</a> · <a href="${B.tiktok}" target="_blank" rel="noopener">TikTok</a></p><p><a href="${B.website}" target="_blank" rel="noopener">${B.website.replace(/^https?:\/\//, "")}</a></p></div>
       <div><h4 id="fLegalH"></h4><p><span id="fCRl"></span>: <span id="fCR"></span></p><p><span id="fVATl"></span>: <span id="fVAT"></span></p><p class="small" id="fVatFoot"></p></div></div>
-      <div class="foot-complaints" id="fComplaints" role="group" aria-labelledby="fComplaintsH"><h4 id="fComplaintsH"></h4><div class="foot-complaints-links"><a id="fComplaintsCall" href="${esc(tel(B.complaintsPhone))}"><svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span id="fComplaintsCallL"></span><span class="ltr" dir="ltr">${esc(B.complaintsPhoneDisplay)}</span></a><a id="fComplaintsWa" href="${esc(waLink("", B.complaintsWhatsapp))}" target="_blank" rel="noopener">${WA_ICON}<span id="fComplaintsWaL"></span><span class="ltr" dir="ltr">${esc(B.complaintsWhatsappDisplay)}</span></a></div></div>
+      <div class="foot-complaints" id="fComplaints" role="group" aria-labelledby="fComplaintsH"><h4 id="fComplaintsH"></h4><div class="foot-complaints-links"><a id="fComplaintsCall" href="${esc(tel(B.complaintsPhone))}"><svg class="wa-ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span id="fComplaintsCallL"></span><span class="ltr" dir="ltr">${esc(B.complaintsPhoneDisplay)}</span></a><a id="fComplaintsWa" href="${esc((B.complaintsWhatsapp ? "https://wa.me/" + B.complaintsWhatsapp : "https://wa.me/"))}" target="_blank" rel="noopener">${WA_ICON}<span id="fComplaintsWaL"></span><span class="ltr" dir="ltr">${esc(B.complaintsWhatsappDisplay)}</span></a></div></div>
       <p class="copy">© <span id="yr"></span> <span id="fBrand"></span> — <span id="fDraft"></span></p></footer>
       <div class="float"><a id="fabWa" class="fab wa" href="#" aria-label="WhatsApp" target="_blank" rel="noopener">${WA_ICON}</a><a id="fabCall" class="fab call" href="${tel(B.phoneMain)}" aria-label="Call">📞</a></div>
       <div id="isoLightbox" class="iso-lb" hidden role="dialog" aria-modal="true">
@@ -241,7 +241,7 @@
       <label>${tt("f_guests")}<input id="fGuests" type="number" min="1" inputmode="numeric" placeholder="50" required></label>
       <label>${tt("f_branch")}<select id="fBranch">${D.branches.map(b => `<option value="${b.id}">${esc(nm(b.name))}</option>`).join("")}<option value="events">${tt("cat_ev")}</option></select></label>
       <label>${tt("f_name")}<input id="fName" type="text" autocomplete="name"></label>
-      <button class="btn btn-g" type="submit">${tt("f_send")}</button><p id="waNotice" class="note small">${B.whatsapp ? tt("wa_ok") : tt("wa_missing")}</p><pre id="waPreview" class="preview" hidden></pre></form>
+      <button class="btn btn-g" type="submit">${tt("f_send")}</button><p id="waNotice" class="note small">${E.whatsapp ? tt("wa_ok") : tt("wa_missing")}</p><pre id="waPreview" class="preview" hidden></pre></form>
       <div><div class="infobox"><b>${tt("ev_loc")}</b><br>📍 Plus code <span class="ltr">${E.plusCode}</span> · <a href="${E.maps}" target="_blank" rel="noopener">${tt("map")}</a><br>🕒 ${hoursTxt(E.hoursSpec)}<br>📞 ${phoneLink(E.phone, E.phoneDisplay)}<br><span class="small note">${tt("unverified")}</span></div>
       <p><a class="btn btn-line" href="butcher.html">${tt("cat_bu")}</a></p></div></div>`)}
     ${sec("gallery", "", `<h2>${tt("gal_h")}</h2>${galleryHTML(["events", "offers"])}<p class="note small">${tt("gal_note")}</p>`)}`;
@@ -254,7 +254,8 @@
       const br = $("#fBranch").value === "events" ? ar("cat_ev") : D.branches.find(b => b.id === $("#fBranch").value).name.ar, name = $("#fName").value.trim();
       const msg = `السلام عليكم، أرغب بطلب عرض سعر من جريللو للمناسبات:\n• نوع المناسبة: ${ar("ev_types")[+$("#fType").value]}\n• التاريخ: ${date}\n• عدد الضيوف: ${g}\n• الفرع/المنطقة: ${br}${name ? `\n• الاسم: ${name}` : ""}\n(اللغة المفضلة للعميل: ${byCode(lang).name})`;
       const pv = $("#waPreview"); pv.hidden = false; pv.textContent = msg;
-      window.open(waLink(msg), "_blank", "noopener");
+      const eventsWa = D.events.whatsapp;
+      window.open(eventsWa ? waLink(msg, eventsWa) : "https://wa.me/?text=" + encodeURIComponent(msg), "_blank", "noopener");
     });
   }
   function pageButcher() {
