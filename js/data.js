@@ -13,7 +13,7 @@ window.GRILLO = {
   "since": 1995,
   "phoneMain": "+966133476777",
   "phoneMainDisplay": "013 347 6777",
-  "whatsapp": "966581048070",
+  "whatsapp": "966531800706",
   "whatsappBooking": "966531800706",
   "whatsappBookingDisplay": "053 180 0706",
   "complaintsPhone": "+966133476777",
@@ -513,8 +513,9 @@ window.GRILLO = {
    "close": "23:30"
   },
   "verifiedOnGoogle": false,
-  "phone": "+966133476777",
-  "phoneDisplay": "013 347 6777",
+  "phone": "+966531800706",
+  "phoneDisplay": "053 180 0706",
+  "whatsapp": "966531800706",
   "group": "events",
   "offers": [
    {
