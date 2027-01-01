@@ -12,7 +12,7 @@
 - Ordering: https://order.grillogo.com/m (menu https://order.grillogo.com/). Keeta link and table booking (https://widget.servmeco.com/?oid=1276, Fanateer): from the Google listings.
 - Talabat (Al-Firdous, https://www.talabat.com/ar/ksa/restaurant/16220/grillo--al-fardous and the English `/ksa/` URL): not used for prices. On 29 Nov 2026 both restaurant URLs returned HTTP 307 to the Talabat country homepage (`/ar/ksa`, `/ksa`); JSON/API probes returned 404 or the same homepage. No item prices could be cross-checked.
 - Instagram @grillo_aljubail (Google listing); TikTok @grillorestgo (owner).
-- ISO 22000:2018 certificate SA26/00000112 (SGS United Kingdom Ltd.), Al-Fanateer branch only (Alkhamis Road, Fanateer, Al Jubail 35811): provided by Ahmed (certificate photo), 30 Nov 2026. Valid 06 October 2026–06 October 2029, subject to satisfactory surveillance audits. Food Category E (catering/food service). Site uses a text/CSS badge plus a cropped photo of the certificate itself (`assets/cert/iso22000.webp`, thumb `iso22000-thumb.webp`) from Ahmed’s photo (`grillo-ads/certs/iso22000_SA26-00000112.jpg`, 30 Nov 2026): steel background trimmed, sheet slightly straightened; logos and QR on the document are part of the photograph. No separate SGS, UKAS or IAF logo files are used.
+- ISO 22000:2018 certificate SA26/00000112 (SGS United Kingdom Ltd.), Al-Fanateer branch only (certificate records the branch's previous address; current address updated 1 Jan 2027): provided by Ahmed (certificate photo), 30 Nov 2026. Valid 06 October 2026–06 October 2029, subject to satisfactory surveillance audits. Food Category E (catering/food service). Site uses a text/CSS badge plus a cropped photo of the certificate itself (`assets/cert/iso22000.webp`, thumb `iso22000-thumb.webp`) from Ahmed’s photo (`grillo-ads/certs/iso22000_SA26-00000112.jpg`, 30 Nov 2026): steel background trimmed, sheet slightly straightened; logos and QR on the document are part of the photograph. No separate SGS, UKAS or IAF logo files are used.
 - CR 2055104363: shown in the grillogo.com footer (legal name مطعم ركن مشوي الجديد لتقديم الوجبات) — confirm.
 - Placeholders: WhatsApp number, email, VAT number, final domain.
 
@@ -133,3 +133,6 @@ There is no separate restaurant-reservation WhatsApp or phone on the site. Table
   - `966581048070` (058 104 8070): complaints WhatsApp only, in the shared footer. Every other WhatsApp link previously using this number now goes to 966531800706.
   - 013 347 6777: calls to branches, the floating call button, the general footer and complaint calls.
   - Restaurant table booking at Al-Fanateer remains the Servmeo widget.
+
+## Al-Fanateer address correction (1 Jan 2027)
+- Current Al-Fanateer address, coordinates 27.1326067, 49.5684346, plus code 4HM9+29 and coordinate-based Maps link: correction from Ahmed, relayed by Maps Manager on 1 Jan 2027, superseding the previous address and approximate Fanateer coordinates.

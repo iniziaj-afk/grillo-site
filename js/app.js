@@ -456,6 +456,7 @@
         openingHoursSpecification: [spec(b.hoursSpec)], areaServed: "Jubail Industrial City", image: url("assets/img/logo-600.webp"), sameAs: [B.instagram, B.tiktok, B.website], parentOrganization: { "@type": "Organization", name: "Grillo Group" } };
       if (b.type !== "butcher") { o.servesCuisine = b.cuisine; o.menu = url("menu.html?branch=" + b.id); o.hasMenu = url("menu.html?branch=" + b.id); o.acceptsReservations = !!b.bookUrl; }
       if (b.lat) o.geo = { "@type": "GeoCoordinates", latitude: b.lat, longitude: b.lng };
+      if (b.id === "fanateer") o.address.postalCode = "35811";
       if (b.rating) o.aggregateRating = { "@type": "AggregateRating", ratingValue: b.rating.value, reviewCount: b.rating.count };
       if (D.certification && D.certification.branch === b.id) {
         const C = D.certification;

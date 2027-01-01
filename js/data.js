@@ -75,12 +75,13 @@ window.GRILLO = {
     "en": "Grillo Restaurant – Al-Fanateer"
    },
    "address": {
-    "ar": "طريق الخميس، الفناتير، الجبيل الصناعية 35811",
-    "en": "Alkhamis Road, Al-Fanateer, Jubail Industrial City 35811"
+    "ar": "مطعم جريللو الفناتير، ضمان سنتر، شارع الشاطئ، حي الفناتير، الجبيل الصناعية 35811",
+    "en": "Grillo Restaurant – Fanateer, Daman Center, Al Shati Street, Al Fanateer, Jubail Industrial City 35811"
    },
-   "lat": 27.132607,
-   "lng": 49.568435,
-   "maps": "https://www.google.com/maps/search/?api=1&query=Grillo+Restaurant+-+Fanateer+Jubail",
+   "lat": 27.1326067,
+   "lng": 49.5684346,
+   "plusCode": "4HM9+29",
+   "maps": "https://www.google.com/maps/search/?api=1&query=27.1326067,49.5684346",
    "phone": "+966133476777",
    "phoneDisplay": "013 347 6777",
    "hoursSpec": {
